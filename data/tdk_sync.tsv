@@ -1,0 +1,55 @@
+# Single source of truth for post-2023 TDK forms synced across BOTH
+# the spellchecker (tr_TR.aff/dic) AND the thesaurus (th_tr_TR_v2.dat/idx).
+#
+# Format: old_form<TAB>new_form<TAB>spell_class<TAB>note
+#   - Single-token old_form -> FORBIDDENWORD in spellchecker + REP -> new_form
+#   - Single-token new_form -> added to spellchecker with spell_class
+#   - ALL rows (single-token and multi-word) -> replaced in thesaurus keys & synonyms
+#
+# Policy note:
+#   - Lowercase adjective 'yürük' (swift/walking) is NOT forbidden here because it is
+#     a separate valid Turkish word; only the ethnic name 'Yürük' -> 'Yörük' is mapped.
+unvan	ünvan	noun_a	TDK 2023 (12th ed.)
+kayyum	kayyım	noun_a	TDK 2023 (12th ed.)
+doğubeyazıt	Doğubayazıt	keepcase	TDK 2023 (12th ed.)
+Doğubeyazıt	Doğubayazıt	keepcase	TDK 2023 (12th ed.)
+herhalde	herhâlde	invar	TDK standard with circumflex
+makina	makine	noun_e_v	TDK standard (replaced makina)
+yeşilzeytin	yeşil zeytin	phrase	TDK 2023 (12th ed.): separate
+yeşilbiber	yeşil biber	phrase	TDK 2023 (12th ed.): separate
+yeşilsoğan	yeşil soğan	phrase	TDK 2023 (12th ed.): separate
+hasıraltı	hasır altı	phrase	TDK 2023 (12th ed.): separate
+akzambak	ak zambak	phrase	TDK 2023 (12th ed.): separate
+pilili	pileli	invar	TDK 2023 (12th ed.)
+akça armudu	akçaarmut	noun_u	TDK 2023 (12th ed.): closed
+boy bos	boy pos	phrase	TDK 2023 (12th ed.)
+çiğ börek	çi börek	phrase	TDK 2023 (12th ed.)
+horon vurmak	horon tepmek	phrase	TDK 2023 (12th ed.)
+kümeden düşmek	küme düşmek	phrase	TDK 2023 (12th ed.)
+Marmara Ereğlisi	Marmaraereğlisi	keepcase	TDK 2023 (12th ed.): closed
+sultan efendi	sultanefendi	noun_e_v	TDK 2023 (12th ed.): closed
+yakan top	yakantop	noun_u	TDK 2023 (12th ed.): closed
+Yürük	Yörük	keepcase	TDK 2023 (12th ed.): ethnic name only
+# Additional TDK rules uncovered via Zemberek non-tdk.dict audit (verified on sozluk.gov.tr):
+ambülans	ambulans	noun_a	TDK standard
+civa	cıva	noun_av	TDK standard
+cüzam	cüzzam	noun_a	TDK standard
+detektif	dedektif	noun_e	TDK standard
+detektör	dedektör	noun_e_u	TDK standard
+etüd	etüt	noun_e_u	TDK standard
+periyod	periyot	noun_u	TDK standard
+veritabanı	veri tabanı	phrase	TDK standard: separate
+anadil	ana dil	phrase	TDK standard: separate
+gözardı	göz ardı	phrase	TDK standard: separate
+eşdeğer	eş değer	phrase	TDK standard: separate
+tokgözlü	tok gözlü	phrase	TDK standard: separate
+ayışığı	ay ışığı	phrase	TDK standard: separate
+çakırkeyf	çakırkeyif	noun_e	TDK standard
+hristiyan	Hristiyan	keepcase	TDK standard: capitalized proper noun
+müslüman	Müslüman	keepcase	TDK standard: capitalized proper noun
+mahkum	mahkûm	noun_u	TDK standard with circumflex
+mezkur	mezkûr	noun_u	TDK standard with circumflex
+sükun	sükûn	noun_u	TDK standard with circumflex
+sükunet	sükûnet	noun_e	TDK standard with circumflex
+sükut	sükût	noun_u	TDK standard with circumflex
+topyekun	topyekûn	noun_u	TDK standard with circumflex

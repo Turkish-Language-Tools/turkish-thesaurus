@@ -1,0 +1,28 @@
+# Curated, researched fixes for mythes-tr (applied to both keys and synonyms).
+# Format: action<TAB>source<TAB>replacement_or_note
+#   drop    : remove corrupt/spam term (and remove entry if key)
+#   replace : rewrite corrupt OCR/encoding/bracket/typo term to correct form
+drop	www.saglikli-yasamak.com[http://www.saglikli-yasamak.com]	spam URL
+drop	hasebi?l	incomplete fragment with broken encoding
+drop	s?e	garbage fragment with broken encoding
+drop	where	English leak (where -> at which)
+drop	at which	English leak (where -> at which)
+replace	benimseme]	benimseme
+replace	iş]	iş
+replace	[seçkinci	seçkinci
+replace	[seçkincilik	seçkincilik
+replace	[[mesele	mesele
+replace	[kaz	kaz
+replace	men\'etmek	men'etmek
+replace	bi?l-vâsıda	bi'l-vâsıta
+replace	fi?l	fiil
+replace	mahf?uz	mahfuz
+replace	mâ?lum	malûm
+replace	nev?an	nev'an
+replace	sür?at	sür'at
+replace	ta?cîl	ta'cîl
+replace	te?kîd	te'kîd
+replace	aldığıabdest ürküttüğü kurbağaya değmemek	aldığı abdest ürküttüğü kurbağaya değmemek
+replace	sağladığıyarar	sağladığı yarar
+replace	ağzınıhayra aç!	ağzını hayra aç!
+replace	?kötü	kötü

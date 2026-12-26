@@ -1,0 +1,1173 @@
+category,key_or_raw,detail,action
+review_long_list,abdan,39 syns: kova|mesane|ünlü|tanınmış|meşhur|adlı|adalan|adaldı|adalır|adalmış...,verified/retained
+normalized_syn,acaralp,'bece\xadrikli' -> 'becerikli',normalized whitespace/soft-hyphen
+normalized_syn,acar,'atıl\xadgan' -> 'atılgan',normalized whitespace/soft-hyphen
+normalized_syn,acar,'ye\xadni' -> 'yeni',normalized whitespace/soft-hyphen
+normalized_syn,acı,'muazzep  olmak' -> 'muazzep olmak',normalized whitespace/soft-hyphen
+review_long_list,acı,46 syns: ıstırap|ölüm|yangın|keder|elem|keskin|şiddetli|koyu|ağrı|sancı...,verified/retained
+fused_dup_removed,acımasızlık,taşyüreklilik,removed invalid fused duplicate
+fused_dup_removed,acımasız,taşyürekli,removed invalid fused duplicate
+review_long_list,acımasız,"31 syns: merhametsiz|merhametsizce|acımaz|allah'tan korkmaz|allahsız|astığı astık, kestiği kestik|başkara|canavar|ceberut|cellât...",verified/retained
+review_long_list,açık,53 syns: açılmış|engelsiz|örtüsüz|çıplak|boş|münhal|vazıh|resim|açıkça|aclan...,verified/retained
+fused_dup_removed,açıklamak,dışarıvurmak,removed invalid fused duplicate
+fused_dup_removed,açıklanmak,faşolmak,removed invalid fused duplicate
+review_long_list,adalan,36 syns: ünlü|şöhretli|adlı|adaldı|adalır|adalmış|adanır|abdan|adıktı|adın...,verified/retained
+review_long_list,adaldı,35 syns: ünlü|adlı|adalan|adalır|adalmış|adanır|abdan|adıktı|adın|adıvar...,verified/retained
+review_long_list,adalır,37 syns: ünlü|tanınmış|meşhur|adlı|adalan|adaldı|adalmış|adanır|abdan|adıktı...,verified/retained
+review_long_list,adalmış,35 syns: ünlü|adlı|adalan|adaldı|adalır|adanır|abdan|adıktı|adın|adıvar...,verified/retained
+review_long_key,"adamın alacası içinde, hayvanın alacası dışında",1 syns,retained proverb/idiom
+review_long_key,adamın iyisi alışverişte belli olur,1 syns,retained proverb/idiom
+review_long_key,"adam yanıla yanıla, pehlivan yenile yenile",1 syns,retained proverb/idiom
+review_long_list,adanır,37 syns: ünlü|tanınmış|meşhur|adlı|adalan|adaldı|adalır|adalmış|abdan|adıktı...,verified/retained
+review_long_list,adıktı,37 syns: ünlü|tanınmış|meşhur|adlı|adalan|adaldı|adalır|adalmış|adanır|abdan...,verified/retained
+review_long_list,adın,37 syns: ünlü|tanınmış|meşhur|adlı|adalan|adaldı|adalır|adalmış|adanır|abdan...,verified/retained
+review_long_list,adıvar,37 syns: ünlü|tanınmış|meşhur|adlı|adalan|adaldı|adalır|adalmış|adanır|abdan...,verified/retained
+self_ref_removed,adil,adil,removed self-reference
+review_long_list,adlı,37 syns: ünlü|tanınmış|adalan|adaldı|adalır|adalmış|adanır|abdan|adıktı|adın...,verified/retained
+normalized_syn,affan,'te\xadmiz' -> 'temiz',normalized whitespace/soft-hyphen
+review_long_key,"ağa borç eder, uşak harç",1 syns,retained proverb/idiom
+review_long_list,ağaç,26 syns: dal|direk|ad|ahşap|ana dal|bahçıvan|bot|dikme|gravür|hak...,verified/retained
+review_long_list,ağaçkakan,63 syns: serçegillerden|ağaç delen|ağaç gaganası|ala kabak|ala kakan|ala takaç|ala takalak|bodovan|cakcak|cırtlık...,verified/retained
+review_long_key,ağanın alnı terlemezse ırgatın burnu kanamaz,1 syns,retained proverb/idiom
+review_long_key,"ağılda oğlak doğsa, dere boyunda otu biter",1 syns,retained proverb/idiom
+review_long_list,ağır,36 syns: ağırbaşlı|gösterişli|çetin|güç|tehlikeli|korkulu|vahim|bunaltıcı|dokunaklı|kırıcı...,verified/retained
+review_long_key,"ağızdan burun yakın, kardeşten karın",2 syns,retained proverb/idiom
+review_long_list,ağız,26 syns: yüzde|munsap|koy|körfez|liman|kavşak|üslûp|uç|kenar|çene...,verified/retained
+fused_dup_removed,ağma,akanyıldız,removed invalid fused duplicate
+self_ref_removed,ağulamak,ağulamak,removed self-reference
+became_empty,ağulamak,(noun)|ağulamak,sense became empty after cleanup
+replaced_key,ağzınıhayra aç!,ağzını hayra aç!,fixed via data/thesaurus_fixes.tsv
+replaced_syn,ağzını hayra açmak,ağzınıhayra aç! -> ağzını hayra aç!,fixed via data/thesaurus_fixes.tsv
+fused_dup_removed,ahiret,öbürdünya,removed invalid fused duplicate
+review_long_key,"akara kokara bakma, çuvala girene bak",1 syns,retained proverb/idiom
+replaced_key,akça armudu,akçaarmut,fixed via data/thesaurus_fixes.tsv
+review_long_key,"akçanın iyisi kesede duran, bahçanın iyisi eve yakın olan",2 syns,retained proverb/idiom
+fused_dup_removed,akdiken,gövemeriği,removed invalid fused duplicate
+review_long_key,"ak gün ağartır, kara gün karartır",2 syns,retained proverb/idiom
+review_long_key,akılsız başın cezasını ayaklar çeker,1 syns,retained proverb/idiom
+self_ref_removed,ak,ak,removed self-reference
+fused_dup_removed,akkız,şevketotu,removed invalid fused duplicate
+review_long_key,akrabanın akrabaya akrep etmez ettiğini,1 syns,retained proverb/idiom
+review_long_key,"akşama karşı gitme, tana karşı yatma",1 syns,retained proverb/idiom
+replaced_key,akzambak,ak zambak,fixed via data/thesaurus_fixes.tsv
+self_ref_removed,alageyik,alageyik,removed self-reference
+fused_dup_removed,albastı,loğusahumması,removed invalid fused duplicate
+fused_dup_removed,albatr,sumermeri,removed invalid fused duplicate
+review_long_list,alçak,26 syns: aşağı|aşağılık|soysuz|namert|adî|ağartmış|ağır|alçakça|basık|denî...,verified/retained
+review_long_key,"alçak at binmeye kolay, öksüz çocuk dövmeye kolay",1 syns,retained proverb/idiom
+review_long_list,aldatmak,26 syns: kandırmak|kazıklamak|dolandırmak|ilgisizliğinden|ayartmak|oyalamak|avutmak|atlatmak|baymak|düdüklemek...,verified/retained
+replaced_key,aldığıabdest ürküttüğü kurbağaya değmemek,aldığı abdest ürküttüğü kurbağaya değmemek,fixed via data/thesaurus_fixes.tsv
+replaced_syn,aldığı abdest ürküttüğü kurbağaya değmemek,sağladığıyarar -> sağladığı yarar,fixed via data/thesaurus_fixes.tsv
+review_long_key,aldığı abdest ürküttüğü kurbağaya değmemek,1 syns,retained proverb/idiom
+normalized_syn,aldırmamak,'pabuç  bırakmamak' -> 'pabuç bırakmamak',normalized whitespace/soft-hyphen
+fused_dup_removed,aldırmamak,aldırışetmemek,removed invalid fused duplicate
+fused_dup_removed,aldırmamak,boşvermek,removed invalid fused duplicate
+review_long_key,aleme cellat lazım; senin olman ne lazım?,1 syns,retained proverb/idiom
+fused_dup_removed,algler,suyosunları,removed invalid fused duplicate
+review_long_key,"alışmış kursak, bulamacını ister",1 syns,retained proverb/idiom
+review_long_key,allah uçamayan kuşa alçacık dal verir,1 syns,retained proverb/idiom
+review_long_key,"allah verince kimin oğlu, kimin kızı demez",2 syns,retained proverb/idiom
+review_long_key,almadığın hayvanı kuyruğundan tutma,1 syns,retained proverb/idiom
+review_long_list,almak,32 syns: örtmek|koymak|başlamak|çalmak|göreve|görevden|gidermek|soldurmak|kaldırmak|fethetmek...,verified/retained
+review_long_key,"al malın iyisini, çekme kaygısını",1 syns,retained proverb/idiom
+review_long_key,"alp çerigde, bilge tirikde",1 syns,retained proverb/idiom
+review_long_key,"alp yağıda, alçak çoğuda",1 syns,retained proverb/idiom
+dropped_syn,altağ,s?e,dropped via data/thesaurus_fixes.tsv
+self_ref_removed,altı kaval üstü şişhane,altı kaval üstü şişhane,removed self-reference
+became_empty,altı kaval üstü şişhane,(noun)|altı kaval üstü şişhane,sense became empty after cleanup
+fused_dup_removed,amaçsız,boşboşbakmak,removed invalid fused duplicate
+replaced_syn,ambulans,ambülans -> ambulans,fixed via data/thesaurus_fixes.tsv
+self_ref_removed,ambulans,ambulans,removed self-reference
+became_empty,ambulans,(noun)|ambülans,sense became empty after cleanup
+replaced_key,ambülans,ambulans,fixed via data/thesaurus_fixes.tsv
+self_ref_removed,ambulans,ambulans,removed self-reference
+became_empty,ambulans,(noun)|ambulans,sense became empty after cleanup
+replaced_syn,amel,fi?l -> fiil,fixed via data/thesaurus_fixes.tsv
+review_long_key,"ana kızına taht kurmuş, baht kuramamış",1 syns,retained proverb/idiom
+review_long_key,"analı kuzu, kınalı kuzu",4 syns,retained proverb/idiom
+review_long_key,"anam babam kesem, elimi soksam yesem",1 syns,retained proverb/idiom
+review_long_key,"anan güzel idi, hani yeri, baban zengin idi, hani evi",1 syns,retained proverb/idiom
+review_long_key,anan turp baban şalgam sen nereden çıktın gülbeşeker,1 syns,retained proverb/idiom
+review_long_key,"anan yahşi, baban yahşi",1 syns,retained proverb/idiom
+review_long_key,"an beni bir kozla, o da çürük çıksın",1 syns,retained proverb/idiom
+fused_dup_removed,androsefal,insanbaşlı,removed invalid fused duplicate
+review_long_list,angış,37 syns: ünlü|tanınmış|meşhur|adlı|adalan|adaldı|adalır|adalmış|adanır|abdan...,verified/retained
+fused_dup_removed,anılmak,adıgeçmek,removed invalid fused duplicate
+fused_dup_removed,anıştırmak,dolaylıanlatmak,removed invalid fused duplicate
+review_long_list,anlamak,32 syns: isteklerini|yararlanmak|ağzının tadını bilmek|ağzının tadınıbilmek|akıl erdirmek|bakmak|bilincine varmak|bilmek|çakmak|çıkarmak...,verified/retained
+self_ref_removed,anlaşıldı vehbi'nin kerrakesi,anlaşıldı vehbi'nin kerrakesi,removed self-reference
+became_empty,anlaşıldı vehbi'nin kerrakesi,(noun)|anlaşıldı vehbi'nin kerrakesi,sense became empty after cleanup
+fused_dup_removed,anlayabilmek,aklıermek,removed invalid fused duplicate
+fused_dup_removed,anlayamamak,aklıalmamak,removed invalid fused duplicate
+review_long_list,anlayışsız,32 syns: kafasız|kavrayışsız|vurdumduymaz|izansız|ferasetsiz|gabi|hoşgörüsüz|ansız|bi-şuur|dibek kafalı...,verified/retained
+normalized_syn,anlayış,'şu\xadur' -> 'şuur',normalized whitespace/soft-hyphen
+review_long_list,anlayış,25 syns: zihniyet|telâkki|feraset|izan|zekâ|abay|anık|basiret|beyin|bilgi...,verified/retained
+review_long_list,anlı,41 syns: ünlü|tanınmış|meşhur|sakin|ağırbaşlı|bellek|hafıza|adlı|adalan|adaldı...,verified/retained
+fused_dup_removed,anot,artıuç,removed invalid fused duplicate
+review_long_list,ansızın,32 syns: birdenbire|anîden|anî|anide|ansız|apansız|apansızın|bedaheten|beklenmedik|birden...,verified/retained
+review_long_list,aptal,54 syns: alık|ahmak|abdal|ablavut|abuli|açık ağızlı|açıkağızlı|akıllı|akılsız|alık salık...,verified/retained
+fused_dup_removed,aptesbozan,sığırtenyası,removed invalid fused duplicate
+review_long_key,arabanın ön tekerleği nereden geçerse art tekerleği de oradan geçer,1 syns,retained proverb/idiom
+replaced_syn,araçla,bi?l-vâsıda -> bi'l-vâsıta,fixed via data/thesaurus_fixes.tsv
+review_long_list,aralık,28 syns: sıra|vakit|uygun|ayakyolu|mesafe|fırsat|geçenek|koridor|espas|açıklık...,verified/retained
+self_ref_removed,araz,araz,removed self-reference
+review_long_key,"ar dünyası değil, kar dünyası",2 syns,retained proverb/idiom
+review_long_key,"arı, bey olan kovana üşer",1 syns,retained proverb/idiom
+review_long_key,"arıca etek, kuruca yatak",1 syns,retained proverb/idiom
+review_long_key,arı gibi eri olanın dağ kadar yeri olur,1 syns,retained proverb/idiom
+fused_dup_removed,arife,öngün,removed invalid fused duplicate
+review_long_list,arka,25 syns: art|peş|beden|koruyucu|kayırıcı|iltimasçı|piston|geçmiş|dal|dip...,verified/retained
+review_long_key,"arkadaşını söyle, kim olduğunu söyleyeyim",1 syns,retained proverb/idiom
+review_long_list,arkadaş,29 syns: sevgili|hempa|refik|yâren|dost|kanka|yaren|ahbap|adaş|aşina...,verified/retained
+self_ref_removed,arkalık,arkalık,removed self-reference
+review_long_key,"armudu soy ye, elmayı say ye",1 syns,retained proverb/idiom
+fused_dup_removed,armut,ökseotu,removed invalid fused duplicate
+review_long_key,"arsız neden arlanır, çul da giyer sallanır",1 syns,retained proverb/idiom
+review_long_key,"arslan postunda, gönül dostunda",1 syns,retained proverb/idiom
+review_long_key,"ar yılı değil, kar yılı",1 syns,retained proverb/idiom
+fused_dup_removed,arzulamak,canıçekmek,removed invalid fused duplicate
+dropped_syn,asalet,hasebi?l,dropped via data/thesaurus_fixes.tsv
+fused_dup_removed,asbest,taşpamuğu,removed invalid fused duplicate
+review_long_key,aslan kükrerse atın ayağı kösteklenir,1 syns,retained proverb/idiom
+review_long_key,"astığı astık, kestiği kestik",1 syns,retained proverb/idiom
+fused_dup_removed,astrofizik,gökfiziği,removed invalid fused duplicate
+fused_dup_removed,astronot,uzayadamı,removed invalid fused duplicate
+review_long_key,aşağı tükürsen sakal yukarı tükürsen bıyık,1 syns,retained proverb/idiom
+review_long_list,aşırı,27 syns: ötede|ötesinde|çok|taşkın|müfrit|ekstrem|çokça|astronomik|baş döndürücü|begayet...,verified/retained
+review_long_key,"ata binen nalını, mıhını arar",1 syns,retained proverb/idiom
+review_long_key,"ata binersen allah'ı, attan inersen atı unutma",1 syns,retained proverb/idiom
+review_long_key,"at, adımına göre değil, adamına göre yürür",1 syns,retained proverb/idiom
+review_long_list,ataklı,37 syns: ünlü|tanınmış|meşhur|adlı|adalan|adaldı|adalır|adalmış|adanır|abdan...,verified/retained
+review_long_list,atalan,36 syns: ünlü|meşhur|adlı|adalan|adaldı|adalır|adalmış|adanır|abdan|adıktı...,verified/retained
+review_long_key,ataların sözü kura'a girmez; ama yanınca yürür,1 syns,retained proverb/idiom
+review_long_list,atalmış,36 syns: ünlü|meşhur|adlı|adalan|adaldı|adalır|adalmış|adanır|abdan|adıktı...,verified/retained
+review_long_key,at at oluncaya kadar sahibi mat olur,1 syns,retained proverb/idiom
+review_long_key,"at beslenirken, kız istenirken",2 syns,retained proverb/idiom
+review_long_list,at,"29 syns: binme|satrançta|astatin|atgillerden|beygir|feres|adkır|ahır|at ahırı|at beslenirken, kız istenirken...",verified/retained
+review_long_list,atıgay,36 syns: ünlü|tanınmış|adlı|adalan|adaldı|adalır|adalmış|adanır|abdan|adıktı...,verified/retained
+normalized_key,'atıl\xadgan','atılgan',normalized whitespace/soft-hyphen
+self_ref_removed,atıl,atıl,removed self-reference
+review_long_list,atıl,42 syns: süreduran|ünlü|tanınmış|meşhur|tembel|işsiz|aylak|etkisiz|adlı|adalan...,verified/retained
+review_long_key,"atım tepmez, itim kapmaz deme",1 syns,retained proverb/idiom
+review_long_list,atış,39 syns: ünlü|meşhur|çarpış|adlı|adalan|adaldı|adalır|adalmış|adanır|abdan...,verified/retained
+review_long_key,"at kudümüy yurt kudümü, avrat kudümü",1 syns,retained proverb/idiom
+fused_dup_removed,atmak,alaşağıetmek,removed invalid fused duplicate
+review_long_list,atmak,29 syns: göndermek|koymak|yerleştirmek|uzatmak|tokat|gülle|örtmek|kovmak|çıkarmak|kabartmak...,verified/retained
+review_long_key,"atma recep, din kardeşiyiz",1 syns,retained proverb/idiom
+fused_dup_removed,atmosfer,havayuvarı,removed invalid fused duplicate
+review_long_list,atsak,37 syns: ünlü|tanınmış|meşhur|adlı|adalan|adaldı|adalır|adalmış|adanır|abdan...,verified/retained
+dropped_key,at which,,dropped via data/thesaurus_fixes.tsv
+review_long_key,"ava gelmez kuş olmaz, başa gelmez iş olmaz",2 syns,retained proverb/idiom
+review_long_key,"avrat malı, kapı mandalı",2 syns,retained proverb/idiom
+fused_dup_removed,ayartmak,aklınıçelmek,removed invalid fused duplicate
+review_long_key,"ay aydın, hesap belli",1 syns,retained proverb/idiom
+normalized_syn,aydın,'or\xadtada' -> 'ortada',normalized whitespace/soft-hyphen
+review_long_list,aydın,26 syns: ışıklı|aydınlık|münevver|vazıh|bilgili|parlak|ruşen|ziyadar|açık|belli...,verified/retained
+review_long_key,"ayı akım, kirpi yumuşağım demiş",1 syns,retained proverb/idiom
+review_long_key,"aza demişler, nereye",1 syns,retained proverb/idiom
+review_long_key,aza kanaat etmeyen çoğu hiç bulamaz,1 syns,retained proverb/idiom
+review_long_key,"az el aş kotarır , çok el iş kotarır",1 syns,retained proverb/idiom
+normalized_syn,azim,'ce\xadsim' -> 'cesim',normalized whitespace/soft-hyphen
+normalized_syn,azim,'şid\xaddetli' -> 'şiddetli',normalized whitespace/soft-hyphen
+normalized_syn,azim,'ehemmiyet\xadli' -> 'ehemmiyetli',normalized whitespace/soft-hyphen
+normalized_syn,azmi,'ka\xadrar' -> 'karar',normalized whitespace/soft-hyphen
+review_long_key,"az veren candan, çok veren maldan",1 syns,retained proverb/idiom
+review_long_key,"bağa bak üzüm olsun, yemeye yüzün olsun",1 syns,retained proverb/idiom
+review_long_key,"bağa bak, üzüm olsun, yemeye yüzün olsun",1 syns,retained proverb/idiom
+review_long_key,"bağ babadan, zeytin dededen kalmalı",1 syns,retained proverb/idiom
+normalized_syn,bağlılaşım,'korelasyon ' -> 'korelasyon',normalized whitespace/soft-hyphen
+review_long_list,bağ,30 syns: nesneler|ortamlar|varlıklar|düğüm|sicim|şerit|sargı|bağlam|deste|demet...,verified/retained
+fused_dup_removed,bahtlı,akyazılı,removed invalid fused duplicate
+fused_dup_removed,baklagillerden,evliyaotu,removed invalid fused duplicate
+review_long_list,baklagillerden,37 syns: acı bakla|akasya|akburçak|bakam|bakla|bezelye|boy otu|brezil|burçak|çayır tirfili...,verified/retained
+review_long_list,balgay,37 syns: ünlü|tanınmış|meşhur|adlı|adalan|adaldı|adalır|adalmış|adanır|abdan...,verified/retained
+review_long_key,bal ile kaymak isteyen akçesine kıymak gerek,1 syns,retained proverb/idiom
+fused_dup_removed,balinagillerden,amberbalığı,removed invalid fused duplicate
+fused_dup_removed,balinalardan,yunusbalığı,removed invalid fused duplicate
+fused_dup_removed,barıştırmak,aralarınıbulmak,removed invalid fused duplicate
+self_ref_removed,barlam,barlam,removed self-reference
+became_empty,barlam,(noun)|barlam,sense became empty after cleanup
+review_long_list,basit,28 syns: bayağı|süssüz|gösterişsiz|kolay|yalın|görgüsüz|olağan|alaturka|anan turp baban şalgam sen nereden çıktın gülbeşeker|avam...,verified/retained
+fused_dup_removed,basketbol,sepettopu,removed invalid fused duplicate
+review_long_key,baskıdaki altından askıdaki salkım yeğdir,2 syns,retained proverb/idiom
+replaced_syn,bastana salatası,yeşilbiber -> yeşil biber,fixed via data/thesaurus_fixes.tsv
+fused_dup_removed,başarıdan,başdöndürmek,removed invalid fused duplicate
+self_ref_removed,başarmak,başarmak,removed self-reference
+review_long_key,başından aşağı kaynar sular dökülmek,1 syns,retained proverb/idiom
+review_long_key,"baş yarılır börk içinde, kol kırılır kürk içinde",2 syns,retained proverb/idiom
+review_long_list,bayağı,41 syns: aşağılık|pespaye|aptal|salak|sıradan|amiyane|banal|âdeta|gerçekten|çok...,verified/retained
+fused_dup_removed,bayılmak,aklıgitmek,removed invalid fused duplicate
+self_ref_removed,bayram,bayram,removed self-reference
+review_long_key,bayram haftasını mangal tahtası anlamak,1 syns,retained proverb/idiom
+review_long_key,bayram haftasınımangal tahtasıanlamak,1 syns,retained proverb/idiom
+replaced_syn,baysal,sükunet -> sükûnet,fixed via data/thesaurus_fixes.tsv
+normalized_key,'bece\xadrikli','becerikli',normalized whitespace/soft-hyphen
+review_long_list,becerikli,37 syns: usta|maharetli|mahir|acar|ateş parçası|avşar|buluşgan|cebbar|celasun|cetiz...,verified/retained
+review_long_list,beğenilen,27 syns: bediî|begisi|beğeni|beğenilir|bigen|bigendik|geçer|geçer akçe|geçerli|gözde...,verified/retained
+fused_dup_removed,beğenmemek,aşağıgörmek,removed invalid fused duplicate
+review_long_key,"bekarın parasını it yer, yakasını bit",1 syns,retained proverb/idiom
+fused_dup_removed,belirlenmezcilik,yadgerekircilik,removed invalid fused duplicate
+fused_dup_removed,belirlenmezci,yadgerekirci,removed invalid fused duplicate
+fused_dup_removed,belirmek,başgöstermek,removed invalid fused duplicate
+replaced_key,benimseme],benimseme,fixed via data/thesaurus_fixes.tsv
+fused_dup_removed,beraberlik,elbirliği,removed invalid fused duplicate
+fused_dup_removed,beyaz,balıkkartalı,removed invalid fused duplicate
+fused_dup_removed,beyaz,telgrafçiçeği,removed invalid fused duplicate
+review_long_list,beyaz,35 syns: ak|alüminyum|aragonit|balık kartalı|beyaz zehir|borik asit|çanta çiçeği|gül|ihram|kamelya...,verified/retained
+review_long_key,"bey mi yaman, el mi yaman",1 syns,retained proverb/idiom
+review_long_key,"bez alırsan musul'dan, kız alırsan asilden",1 syns,retained proverb/idiom
+review_long_key,"bıçak yarası onulur, dil yarası onulmaz",1 syns,retained proverb/idiom
+review_long_list,bırakmak,26 syns: koymak|unutmak|saklamak|artırmak|görevlendirmek|sarkıtmak|kişi|boşamak|döndürmek|bakılmak...,verified/retained
+review_long_list,biçim,28 syns: şekil|format|örnek|form|tarz|dadacılık|dalan|dil bilimi|fason|filoloji...,verified/retained
+review_long_list,bilgili,27 syns: malûmatlı|haberli|bilerek|agâh|anaç|aydın|aydınalp|bilge|bir ağacın gölgesinde bir sürü yatar|bitirmiş...,verified/retained
+review_long_list,bilgi,30 syns: malûmat|vukuf|eğitim|öğretim|araştırma|anlayış|öğrenme|bilim|bel|bellenti...,verified/retained
+replaced_syn,bilinen,mâ?lum -> malûm,fixed via data/thesaurus_fixes.tsv
+replaced_key,bi?l-vâsıda,bi'l-vâsıta,fixed via data/thesaurus_fixes.tsv
+review_long_key,"bin atın varsa inişte in, bir atın varsa yokuşta bin",3 syns,retained proverb/idiom
+review_long_key,bir acı kahvenin kırk yıl hatırı vardır,1 syns,retained proverb/idiom
+review_long_key,bir ağacın gölgesinde bir sürü yatar,2 syns,retained proverb/idiom
+review_long_key,bir avuç altının olacağına bir avuç toprağın olsun,2 syns,retained proverb/idiom
+replaced_syn,biraz,nev?an -> nev'an,fixed via data/thesaurus_fixes.tsv
+review_long_key,"bir baba dokuz oğlu besler, dokuz oğul bir babayı beslemez",1 syns,retained proverb/idiom
+review_long_list,birdenbire,31 syns: ansızın|hemencecik|anî|anîden|ansız|apansızın|bedaheten|beklenmedik|damlamak|dangadak...,verified/retained
+review_long_key,bir dirhem gümüşün üstünde oturmaya bir kantar göt gerek,1 syns,retained proverb/idiom
+review_long_key,bir elinin verdiğini öbür elin görmesin,1 syns,retained proverb/idiom
+review_long_key,"bir elin nesi var, iki elin sesi var",1 syns,retained proverb/idiom
+review_long_key,bir fincan kahvenin kırk yıl hatırı vardır,1 syns,retained proverb/idiom
+review_long_key,"bir görüş, bir kör biliş",1 syns,retained proverb/idiom
+fused_dup_removed,birini,alaşağıetmek,removed invalid fused duplicate
+review_long_list,birini,"25 syns: alaşağı etmek|alıkoymak|anan yahşi, baban yahşi|ayartmak|başını belâya sokmak|başınıbelâya sokmak|dağa kaldırmak|damarına basmak|eline doğmak|fitlemek...",verified/retained
+review_long_list,birleşikgillerden,32 syns: acı marul|andız otu|ayçiçeği|aynısefa|badat|birincivasıf|civanperçemi|deve dikeni|devetabanı|dulavrat otu...,verified/retained
+normalized_syn,birlikte,'hep  beraber' -> 'hep beraber',normalized whitespace/soft-hyphen
+review_long_key,"bir o yana, bir bu yana",1 syns,retained proverb/idiom
+review_long_key,"bir sıçrarsın çekirge, iki sıçrarsın çekirge, üçüncüde ele geçersin çekirge",1 syns,retained proverb/idiom
+fused_dup_removed,bitirilmek,arkasıalınmak,removed invalid fused duplicate
+review_long_list,bitirmek,32 syns: yorgun|tüketmek|tamamlamak|sonuçlandırmak|yormak|mahvetmek|alk|bağlamak|berhava etmek|çizgi çekmek...,verified/retained
+fused_dup_removed,biyolog,dirimbilimci,removed invalid fused duplicate
+fused_dup_removed,biyolojik,dirimbilimsel,removed invalid fused duplicate
+review_long_key,"bizim gelin bizden kaçar, tutar ellere başını açar",1 syns,retained proverb/idiom
+fused_dup_removed,bocalamak,aklıkarışmak,removed invalid fused duplicate
+fused_dup_removed,boksör,yumrukoyuncusu,removed invalid fused duplicate
+fused_dup_removed,boks,yumrukoyunu,removed invalid fused duplicate
+review_long_list,bolluk,29 syns: fazlalık|artagan|artım|arturu|atuk|bardam|baysal|baytag|bereket|bol bolamat...,verified/retained
+self_ref_removed,bolşevik,bolşevik,removed self-reference
+became_empty,bolşevik,(noun)|bolşevik,sense became empty after cleanup
+self_ref_removed,bolşevizm,bolşevizm,removed self-reference
+replaced_syn,bos,boy bos -> boy pos,fixed via data/thesaurus_fixes.tsv
+fused_dup_removed,bostanotu,şevketotu,removed invalid fused duplicate
+fused_dup_removed,boşanmak,boşolmak,removed invalid fused duplicate
+review_long_key,"boşboğazı cehenneme atmışlar, odun yaş diye bağırmış",1 syns,retained proverb/idiom
+review_long_list,boş,44 syns: içinde|işsiz|bilgisiz|münhal|verimsiz|anlamsız|abes|abur cubur|açık|berhava...,verified/retained
+replaced_key,boy bos,boy pos,fixed via data/thesaurus_fixes.tsv
+self_ref_removed,boy pos,boy pos,removed self-reference
+replaced_syn,boy pos,boy bos -> boy pos,fixed via data/thesaurus_fixes.tsv
+self_ref_removed,boy pos,boy pos,removed self-reference
+became_empty,boy pos,(noun)|boy bos,sense became empty after cleanup
+review_long_key,"boyuma göre boy buldum, huyuma göre huy bulamadım",1 syns,retained proverb/idiom
+review_long_list,bozmak,33 syns: dokunmak|yenmek|bozdurmak|bırakmak|dağıtmak|ağzına burnuna bulaştırmak|becermek|benzetmek|cılk etmek|çalmak...,verified/retained
+review_long_list,bozuk,28 syns: kızgın|sıkıntılı|kötümser|gergin|huzursuz|karışık|madenî|avara|berbat|berduş...,verified/retained
+fused_dup_removed,bozulmak,cılkıçıkmak,removed invalid fused duplicate
+review_long_list,bozulmak,29 syns: ekşimek|içerlemek|dağılmak|ağırlaşmak|arıza yapmak|başkalaşmak|battal edilmek|berbat olmak|bılkımak|bozuşmak...,verified/retained
+review_long_list,budala,30 syns: ahmak|akılsız|alık|ayran ağızlı|ayran budalası|beberuhi|bön|bönce|cennet öküzü|divane...,verified/retained
+fused_dup_removed,buğdaygillerden,şekerkamışı,removed invalid fused duplicate
+fused_dup_removed,buğdaygillerden,zembilotu,removed invalid fused duplicate
+review_long_list,buğdaygillerden,26 syns: akdarı|arpa|ayrık otu|bambu|çavdar|çayır yulafı|çim|darı|delice|domuz ayrık otu...,verified/retained
+review_long_key,buğday hicaz'a giderken arpaya ince yufkaya karışma demiş,2 syns,retained proverb/idiom
+review_long_key,"buğdayım var deme ambara girmeyince, oğlum var deme yoksulluğa ermeyince",1 syns,retained proverb/idiom
+review_long_key,"bulanık su, balıkçının yarı kazancıdır",1 syns,retained proverb/idiom
+review_long_key,"buldum bilemedim, bildim bulamadım",1 syns,retained proverb/idiom
+fused_dup_removed,bulmak,baliğolmak,removed invalid fused duplicate
+replaced_syn,bulucu,detektör -> dedektör,fixed via data/thesaurus_fixes.tsv
+self_ref_removed,buradan,buradan,removed self-reference
+became_empty,buradan,(noun)|buradan,sense became empty after cleanup
+fused_dup_removed,burjuva,kentsoylu,removed invalid fused duplicate
+fused_dup_removed,burmak,iğdişetmek,removed invalid fused duplicate
+self_ref_removed,buyruk,buyruk,removed self-reference
+review_long_key,"bülbülü altın kafese koymuşlar, ah vatanım demiş",1 syns,retained proverb/idiom
+review_long_list,bütün,30 syns: eksiksiz|tam|parçalanmamış|bütünü|ufaklık|birlik|tamlık|bilcümle|bilumum|bütünleme...,verified/retained
+review_long_key,bütünleştirilmiş sayısal ağ hizmetleri,1 syns,retained proverb/idiom
+review_long_list,büyük,56 syns: yetişkin|önemli|boyutları|çok|aga|aka|atilla|aynabakar|azim|balaban...,verified/retained
+fused_dup_removed,cadde,anayol,removed invalid fused duplicate
+review_long_key,"cahilin dostluğundan, alimin düşmanlığı yeğdir",1 syns,retained proverb/idiom
+review_long_key,"cambaz ipte, balık dipte gerek",1 syns,retained proverb/idiom
+review_long_key,cami duvarına işeyen itin ölümü yakındır,1 syns,retained proverb/idiom
+review_long_key,caminin mumunu yiyen kedinin gözü kör olur,1 syns,retained proverb/idiom
+review_long_key,"canım dese, canım çıksın diyor sanmak",1 syns,retained proverb/idiom
+review_long_list,canlı,49 syns: yaşayan|güçlü|etkili|hareketli|hayvan|diri|hayat dolu|dinamik|aktif|alev gibi parlamak...,verified/retained
+normalized_key,'ce\xadsim','cesim',normalized whitespace/soft-hyphen
+review_long_list,cesur,35 syns: yürekli|cesaretli|yiğit|alpay|alperen|aydinç|bahadır|baskak|bıçkın|bozcak...,verified/retained
+replaced_syn,cıva,civa -> cıva,fixed via data/thesaurus_fixes.tsv
+self_ref_removed,cıva,cıva,removed self-reference
+dropped_syn,cihetiyle,hasebi?l,dropped via data/thesaurus_fixes.tsv
+replaced_key,civa,cıva,fixed via data/thesaurus_fixes.tsv
+self_ref_removed,cıva,cıva,removed self-reference
+fused_dup_removed,civanperçemi,kandilçiçeği,removed invalid fused duplicate
+fused_dup_removed,coşmak,ateşalmak,removed invalid fused duplicate
+fused_dup_removed,coşmak,ayranıkabarmak,removed invalid fused duplicate
+fused_dup_removed,cömert,eliaçık,removed invalid fused duplicate
+review_long_list,cömert,40 syns: selek|semih|verimli|abadan|abakan|açık elli|aga|ağa|ahi|akı...,verified/retained
+fused_dup_removed,cumhurbaşkanı,cumhurreisi,removed invalid fused duplicate
+replaced_key,cüzam,cüzzam,fixed via data/thesaurus_fixes.tsv
+self_ref_removed,çaba,çaba,removed self-reference
+review_long_list,çabucak,35 syns: çabucacık|hızla|sür'atle|aceleten|acilen|alelacele|anında|bir anda|bir çırpıda|bir hamlede...,verified/retained
+review_long_list,çabuk,26 syns: çabucak|tez|hızlı|çapan|çabalayan|acele|acul|alaminüt|çala kalem|çalâk...,verified/retained
+replaced_syn,çabukluk,sür?at -> sür'at,fixed via data/thesaurus_fixes.tsv
+self_ref_removed,çağdaş,çağdaş,removed self-reference
+self_ref_removed,çağlayan,çağlayan,removed self-reference
+review_long_key,"çağrılan yere erinme, çağrılmayan yere görünme",1 syns,retained proverb/idiom
+self_ref_removed,çakıl,çakıl,removed self-reference
+self_ref_removed,çakır,çakır,removed self-reference
+replaced_key,çakırkeyf,çakırkeyif,fixed via data/thesaurus_fixes.tsv
+self_ref_removed,çakırkeyif,çakırkeyif,removed self-reference
+replaced_syn,çakırkeyif,çakırkeyf -> çakırkeyif,fixed via data/thesaurus_fixes.tsv
+self_ref_removed,çakırkeyif,çakırkeyif,removed self-reference
+review_long_key,"çalışan aptal, yatan akıllıdan iyidir",1 syns,retained proverb/idiom
+self_ref_removed,çalışkan,çalışkan,removed self-reference
+fused_dup_removed,çalışmamak,boşdurmak,removed invalid fused duplicate
+review_long_list,çalmak,26 syns: aşırmak|kırmak|süpürmek|temizlemek|benzemek|andırmak|atmak|çarpmak|vurmak|bozmak...,verified/retained
+review_long_key,"çamuru karnında, çiçeği burnunda",1 syns,retained proverb/idiom
+review_long_key,çanağa ne doğrarsan kaşığında o çıkar,1 syns,retained proverb/idiom
+review_long_list,çaptuğ,37 syns: ünlü|tanınmış|meşhur|adlı|adalan|adaldı|adalır|adalmış|adanır|abdan...,verified/retained
+review_long_key,"çarık çarıkla, sarık sarıkla",1 syns,retained proverb/idiom
+fused_dup_removed,çarpma,canıacımak,removed invalid fused duplicate
+review_long_list,çavaş,37 syns: ünlü|tanınmış|meşhur|adlı|adalan|adaldı|adalır|adalmış|adanır|abdan...,verified/retained
+review_long_list,çava,37 syns: ünlü|tanınmış|meşhur|adlı|adalan|adaldı|adalır|adalmış|adanır|abdan...,verified/retained
+review_long_list,çekici,26 syns: alımlı|cazibeli|cazip|ahu gibi|ahu parçası|albenili|alınçak|artur|bayın|bazda...,verified/retained
+fused_dup_removed,çekilmek,fariğolmak,removed invalid fused duplicate
+review_long_list,çekmek,29 syns: benzemek|döşemek|niyet|vantuz|öğütmek|poliçe|sarmak|koymak|germek|atmak...,verified/retained
+replaced_syn,çeşitçe,nev?an -> nev'an,fixed via data/thesaurus_fixes.tsv
+fused_dup_removed,çevirmek,başvermek,removed invalid fused duplicate
+review_long_list,çevre,27 syns: muhit|fiziksel|sosyal|toplumsal|konteks|dolayı|etraf|âlem|banliyö|belde...,verified/retained
+review_long_list,çıkarmak,38 syns: anlamak|bulmak|hatırlamak|söylemek|tat|hırs|sağlamak|giysi|soymak|yayımlamak...,verified/retained
+review_long_list,çıkmak,49 syns: ayrılmak|yayılmak|gitmek|sağlanmak|yürümek|eksilmek|vurmak|koyulmak|varmak|duyulmak...,verified/retained
+fused_dup_removed,çıldırmak,aklınıoynatmak,removed invalid fused duplicate
+self_ref_removed,çımbar,çımbar,removed self-reference
+review_long_list,çıplak,35 syns: yalın|apaçık|nü|muhafazasız|korunmayan|kel|hayvan|çorak|gizlenmeyen|katışıksız...,verified/retained
+fused_dup_removed,çiğdem,mahmurçiçeği,removed invalid fused duplicate
+review_long_key,"çingene ciğer pişirir, yemeden karnın şişirir",1 syns,retained proverb/idiom
+review_long_key,"çirkefe taş atma, üstüne sıçrar",1 syns,retained proverb/idiom
+review_long_list,çirkin,27 syns: karanlık|dalavereli|şüpheli|acuze|aynasız|bed|berbat|bet|cadı|galiz...,verified/retained
+self_ref_removed,çizer,çizer,removed self-reference
+review_long_key,"çoban aldı bağa gitti, kurt aldı dağa gitti",1 syns,retained proverb/idiom
+review_long_key,"çocuk seversen beşikte, koca seversen döşekte",1 syns,retained proverb/idiom
+review_long_list,çok,54 syns: sayı|nicelik|değer|güç|güçlük|aşırı|aşkın|bayağı|bîgaye|bir düzine...,verified/retained
+fused_dup_removed,çullukgillerden,batakçulluğu,removed invalid fused duplicate
+review_long_key,"dağ dağa kavuşmaz, insan insana kavuşur",2 syns,retained proverb/idiom
+fused_dup_removed,dalgıç,balıkadam,removed invalid fused duplicate
+fused_dup_removed,dalgıç,kurbağaadam,removed invalid fused duplicate
+fused_dup_removed,danaburnu,kökkurdu,removed invalid fused duplicate
+review_long_list,dar,27 syns: az|elverişsiz|sınırlı|güçlükle|ancak|sıkıntılı|yetersiz|ensiz|balina|boş inanç...,verified/retained
+review_long_key,davacın kadı olursa yardımcın allah olsun,1 syns,retained proverb/idiom
+fused_dup_removed,davranış,bayağıkaçmak,removed invalid fused duplicate
+review_long_list,davranış,26 syns: tutum|muamele|hareket|amel|anası kılıklı|ataklık|bayağı kaçmak|çizi|davranım|devin...,verified/retained
+review_long_key,"davulu biz çaldık, parsayı başkası topladı",1 syns,retained proverb/idiom
+review_long_list,dayanıklı,44 syns: sağlam|metanetli|metin|mütehammil|dayanabilen|güçlü|mukavim|zorlu|abar|avar...,verified/retained
+fused_dup_removed,dayanışma,elbirliği,removed invalid fused duplicate
+review_long_list,dayanmak,29 syns: birinden|tutunmak|çekmek|sabretmek|varmak|ulaşmak|yetişmek|dayanıklıolmak|varlığınıkorumak|abanmak...,verified/retained
+replaced_syn,dedektif,detektif -> dedektif,fixed via data/thesaurus_fixes.tsv
+self_ref_removed,dedektif,dedektif,removed self-reference
+became_empty,dedektif,(noun)|detektif,sense became empty after cleanup
+replaced_syn,dedektör,detektör -> dedektör,fixed via data/thesaurus_fixes.tsv
+self_ref_removed,dedektör,dedektör,removed self-reference
+review_long_key,"dediği dedik, çaldığı düdük",1 syns,retained proverb/idiom
+review_long_list,değersiz,52 syns: önemsiz|kıymetsiz|naçiz|aftos piyos|beş paralık|cavalacoz|ciğeri beş para etmez|çapsız|çarpık çurpuk|çöp arabası...,verified/retained
+replaced_syn,değer,boy bos -> boy pos,fixed via data/thesaurus_fixes.tsv
+normalized_syn,değer,'paye  vermek' -> 'paye vermek',normalized whitespace/soft-hyphen
+review_long_list,değer,33 syns: üstün|kıymet|paha|bedel|biçmek|bir|boy pos|çap|çok|eder...,verified/retained
+review_long_key,değirmende doğan sıçan gök gürültüsünden korkmaz,2 syns,retained proverb/idiom
+review_long_key,değirmende doğmuş sıçan gök gürlemesinden korkmaz,1 syns,retained proverb/idiom
+review_long_key,"deli deliden hoşlanır, imam ölüden",1 syns,retained proverb/idiom
+review_long_key,"deli ile çıkma yola, başına getirir bela",1 syns,retained proverb/idiom
+review_long_key,"deli kız düğün etmiş, kendi baş sedire geçmiş",1 syns,retained proverb/idiom
+fused_dup_removed,delirmek,aklınıkaçırmak,removed invalid fused duplicate
+review_long_key,"demir tavında, dilber çağında",1 syns,retained proverb/idiom
+fused_dup_removed,demokrasi,elerki,removed invalid fused duplicate
+fused_dup_removed,denetlemek,teftişetmek,removed invalid fused duplicate
+fused_dup_removed,deneyimli,denizkurdu,removed invalid fused duplicate
+self_ref_removed,deniz,deniz,removed self-reference
+normalized_syn,deniz,'der\xadya' -> 'derya',normalized whitespace/soft-hyphen
+review_long_list,deniz,26 syns: çokluk|yoğunluk|dalay|bahir|balık çiftliği|balıklava|cengiz|çengiz|dalıp çıkmak|dalyan...,verified/retained
+fused_dup_removed,denizlerde,suyosunları,removed invalid fused duplicate
+fused_dup_removed,dertlenmek,bağrınıezmek,removed invalid fused duplicate
+review_long_key,dervişin fikri ne ise zikri de odur,1 syns,retained proverb/idiom
+normalized_key,'der\xadya','derya',normalized whitespace/soft-hyphen
+self_ref_removed,destûr,destûr,removed self-reference
+replaced_key,detektif,dedektif,fixed via data/thesaurus_fixes.tsv
+self_ref_removed,dedektif,dedektif,removed self-reference
+replaced_key,detektör,dedektör,fixed via data/thesaurus_fixes.tsv
+self_ref_removed,dedektör,dedektör,removed self-reference
+review_long_key,"deve bir akçeye , deve bin akçeye",1 syns,retained proverb/idiom
+fused_dup_removed,devirmek,aşağıalmak,removed invalid fused duplicate
+review_long_key,"devletliye dokun geç, fukaradan sakın geç",1 syns,retained proverb/idiom
+review_long_key,"devlet oğul, mal tahıl, mülk değirmen",1 syns,retained proverb/idiom
+normalized_syn,dil,'zeba\xadn' -> 'zeban',normalized whitespace/soft-hyphen
+normalized_syn,diller,'li\xadsânları' -> 'lisânları',normalized whitespace/soft-hyphen
+replaced_syn,dindar,müslüman -> Müslüman,fixed via data/thesaurus_fixes.tsv
+dropped_syn,din,hasebi?l,dropped via data/thesaurus_fixes.tsv
+review_long_key,"dipsiz kile, boş ambar",1 syns,retained proverb/idiom
+fused_dup_removed,disiplin,sıkıdüzen,removed invalid fused duplicate
+fused_dup_removed,dişli,amberbalığı,removed invalid fused duplicate
+fused_dup_removed,dizayn,tasarçizim,removed invalid fused duplicate
+replaced_syn,doğru,müslüman -> Müslüman,fixed via data/thesaurus_fixes.tsv
+review_long_list,doğru,53 syns: gerçek|dürüst|sapmadan|akla|yasa|namuslu|hakikat|yanlışsız|eksiksiz|dosdoğru...,verified/retained
+review_long_key,doğru söyleyeni dokuz köyden kovarlar,1 syns,retained proverb/idiom
+review_long_key,"dokuz keçe, su geçe; bir deri, soğuk geri",1 syns,retained proverb/idiom
+dropped_syn,dolayı,hasebi?l,dropped via data/thesaurus_fixes.tsv
+review_long_key,"domuz derisi post olmaz, eski düşman dost olmaz",1 syns,retained proverb/idiom
+review_long_key,"dost evinde başını bağla, düşman evinde tırnağını kes",1 syns,retained proverb/idiom
+review_long_list,dost,33 syns: sevilen|güvenilen|müttefik|metres|zamazingo|gönüldaş|ahbap|ahu|arkadaş|aşina...,verified/retained
+fused_dup_removed,dudak yarığı,tavşandudağı,removed invalid fused duplicate
+fused_dup_removed,durdurmak,ardınıkesmek,removed invalid fused duplicate
+replaced_syn,durul,sükun -> sükûn,fixed via data/thesaurus_fixes.tsv
+review_long_list,durum,33 syns: hâl|vaziyet|keyfiyet|mevki|pozisyon|konum|yaşam|hayat|süreğenlik|duruş...,verified/retained
+fused_dup_removed,dutgillerden,ekmekağacı,removed invalid fused duplicate
+fused_dup_removed,dutgillerden,kâğıtdutu,removed invalid fused duplicate
+review_long_key,"duvarın beri yüzü beri, öte yüzü öte",2 syns,retained proverb/idiom
+fused_dup_removed,duvar sedefi,dalakotu,removed invalid fused duplicate
+fused_dup_removed,duyurmak,faşetmek,removed invalid fused duplicate
+replaced_syn,düğümleme,te?kîd -> te'kîd,fixed via data/thesaurus_fixes.tsv
+replaced_syn,düğümlenme,te?kîd -> te'kîd,fixed via data/thesaurus_fixes.tsv
+review_long_key,"dünya bol olmuş neye yarar, pabuç dar olduktan sonra",2 syns,retained proverb/idiom
+review_long_list,dünya,28 syns: çevre|ortam|camia|dış|duygu|herkes|acun|yer|yerküre|yer yuvarı...,verified/retained
+review_long_key,dünyada tasasız baş bostan korkuluğunda bulunur,2 syns,retained proverb/idiom
+self_ref_removed,düşeyazmak,düşeyazmak,removed self-reference
+became_empty,düşeyazmak,(noun)|düşeyazmak,sense became empty after cleanup
+fused_dup_removed,düşkünlerevi,bakımyurdu,removed invalid fused duplicate
+review_long_list,düşmek,36 syns: durduğu|bulunduğu|yağmak|vurmak|değmek|rastlamak|hızı|gücü|azalmak|düşkünleşmek...,verified/retained
+fused_dup_removed,düşünce,çağınıaşmak,removed invalid fused duplicate
+review_long_list,düşünce,57 syns: mütalâa|fikir|mülâhaza|ide|tasa|kaygı|sıkıntı|niyet|tasarı|ilke...,verified/retained
+review_long_key,"düşüne düşüne görmeli işi, sonra pişman olmamalı kişi",1 syns,retained proverb/idiom
+review_long_list,düz,34 syns: doğru|müstevî|yayvan|yalın|sade|süssüz|çizgisiz|düzlük|ova|düziko...,verified/retained
+review_long_list,düzenli,25 syns: sistemli|kararlı|tertipli|muntazam|nizamlı|metodik|ahenkli|ayarlı|derli toplu|derneşik...,verified/retained
+review_long_list,düzensiz,36 syns: karışık|tertipsiz|intizamsız|gayrimuntazam|sistemsiz|ağır aksak|ahenksiz|alaturka|aritmik|ayarsız...,verified/retained
+review_long_list,düzen,48 syns: uyum|nizam|sistem|yerleştirme|tertip|rejim|akort|dolap|hile|kural...,verified/retained
+fused_dup_removed,düzeyi,aşağıdüşmek,removed invalid fused duplicate
+review_long_list,düzgün,34 syns: muntazam|düzenli|kusursuz|insicamlı|rabıtalı|fondöten|iyi|kadınların|düzülü|gidişat...,verified/retained
+self_ref_removed,düzmecilik,düzmecilik,removed self-reference
+fused_dup_removed,ebeveyn,anababa,removed invalid fused duplicate
+review_long_key,eceli gelen köpek cami duvarına işer,1 syns,retained proverb/idiom
+review_long_key,eceli gelen sıçan kedinin taşaklarını kaşır,1 syns,retained proverb/idiom
+self_ref_removed,egemen,egemen,removed self-reference
+review_long_list,eğlenmek,29 syns: beklemek|neşeli|oyalanmak|alaya almak|dalga geçmek|dalgaya almak|dil çıkarmak|durmak|eğleşmek|film çevirmek...,verified/retained
+review_long_key,"eğri otur , doğru söyle",2 syns,retained proverb/idiom
+normalized_key,'ehemmiyet\xadli','ehemmiyetli',normalized whitespace/soft-hyphen
+review_long_key,"ekici ol, bilici olma",1 syns,retained proverb/idiom
+review_long_list,eksiksiz,32 syns: tam|tamam|iyi|namuslu|temiz|bir bir|bütün|çeyiz çemen|doğru|dört başı mamur...,verified/retained
+fused_dup_removed,ekspresyonizm,dışavurumculuk,removed invalid fused duplicate
+review_long_key,"el ağzına bakan, karısını tez boşar",1 syns,retained proverb/idiom
+review_long_key,el el için ağlamaz; başına kara bağlamaz,1 syns,retained proverb/idiom
+review_long_key,el elin eşeğini türkü çağırarak arar,1 syns,retained proverb/idiom
+review_long_key,"ele verir talkını, kendi yutar salkımı",1 syns,retained proverb/idiom
+review_long_key,"elimi sallasam ellisi, başımı sallasam tellisi",1 syns,retained proverb/idiom
+review_long_key,elinin hamuruyla erkek işine karışmak,1 syns,retained proverb/idiom
+replaced_syn,elitist,[seçkinci -> seçkinci,fixed via data/thesaurus_fixes.tsv
+replaced_syn,elitizm,[seçkincilik -> seçkincilik,fixed via data/thesaurus_fixes.tsv
+replaced_syn,elitizm,benimseme] -> benimseme,fixed via data/thesaurus_fixes.tsv
+fused_dup_removed,elma,ökseotu,removed invalid fused duplicate
+review_long_key,"elmanın yarısı o, yarısı bu",1 syns,retained proverb/idiom
+review_long_key,"el terazi, göz mizan",1 syns,retained proverb/idiom
+fused_dup_removed,el,eltası,removed invalid fused duplicate
+review_long_list,el,44 syns: ülke|mülkiyet|kez|defa|yönetim|baskı|etki|yabancı|yurt|il...,verified/retained
+normalized_syn,emekli aylığı,'emekli  maaşı' -> 'emekli maaşı',normalized whitespace/soft-hyphen
+normalized_key,'emekli  maaşı','emekli maaşı',normalized whitespace/soft-hyphen
+fused_dup_removed,emircik,iskelekuşu,removed invalid fused duplicate
+self_ref_removed,emir,emir,removed self-reference
+review_long_key,"emmim, dayım kesem; elimi soksam yesem",1 syns,retained proverb/idiom
+review_long_key,"erdiğine erer, ermediğine taş atar",1 syns,retained proverb/idiom
+review_long_key,"er ekmeği, meydan ekmeği",1 syns,retained proverb/idiom
+fused_dup_removed,erinleşmek,baliğolmak,removed invalid fused duplicate
+fused_dup_removed,erişmek,baliğolmak,removed invalid fused duplicate
+self_ref_removed,erkek,erkek,removed self-reference
+review_long_key,"erken kalktım işime, şeker kattım aşıma",1 syns,retained proverb/idiom
+fused_dup_removed,esirgemek,diriğetmek,removed invalid fused duplicate
+review_long_key,eski diye atma kürkünü; gerek olur bürünürsün bir günü,1 syns,retained proverb/idiom
+fused_dup_removed,eskimek,çağıgeçmek,removed invalid fused duplicate
+review_long_list,eski,"25 syns: yıpranmış|sabık|atik|çakmaksız|çarkıt|çıkma|emektar|esbak|ezelî|her şeyin yenisi, dostun eskisi...",verified/retained
+fused_dup_removed,eskrim,kılıçoyunu,removed invalid fused duplicate
+fused_dup_removed,estetik,güzelduyu,removed invalid fused duplicate
+fused_dup_removed,estetik,güzelduyusal,removed invalid fused duplicate
+fused_dup_removed,estetizm,güzelduyuculuk,removed invalid fused duplicate
+self_ref_removed,estonca,estonca,removed self-reference
+became_empty,estonca,(noun)|estonca,sense became empty after cleanup
+replaced_key,eşdeğer,eş değer,fixed via data/thesaurus_fixes.tsv
+review_long_key,eşeğe rakı içirmişler; çulunu bahşiş vermiş,1 syns,retained proverb/idiom
+review_long_key,"eşeği düğüne çağırmışlar, ya odun eksik, ya su demiş",1 syns,retained proverb/idiom
+review_long_key,"eşek kuyruğu gibi ne uzar, ne kısalır",1 syns,retained proverb/idiom
+review_long_list,eş,51 syns: etene|son|meşime|benzeri|benzer|refik|refika|kuma|ortak|arkadaş...,verified/retained
+fused_dup_removed,etene,döleşi,removed invalid fused duplicate
+fused_dup_removed,eter,lokmanruhu,removed invalid fused duplicate
+review_long_key,"et kanlı gerek, yiğit canlı",1 syns,retained proverb/idiom
+review_long_key,et ne kadar arık olsa ekmek üstünde yaraşır,1 syns,retained proverb/idiom
+fused_dup_removed,etnograf,budunbetimci,removed invalid fused duplicate
+review_long_list,ev,28 syns: aile|soy|nesil|konut|kültürel|mesken|ikametgâh|dar|yuva|hane...,verified/retained
+review_long_key,evine göre pişir aşını; erine göre bağla başını,1 syns,retained proverb/idiom
+review_long_key,"evlat doğurdum, gönlünü doğurmadım",1 syns,retained proverb/idiom
+self_ref_removed,evliya,evliya,removed self-reference
+review_long_key,"evvel can, sonra canan",1 syns,retained proverb/idiom
+replaced_syn,evvele,mâ?lum -> malûm,fixed via data/thesaurus_fixes.tsv
+replaced_syn,eylem,fi?l -> fiil,fixed via data/thesaurus_fixes.tsv
+self_ref_removed,eylül,eylül,removed self-reference
+fused_dup_removed,fagositoz,gözeyutarlığı,removed invalid fused duplicate
+self_ref_removed,fakslama,fakslama,removed self-reference
+became_empty,fakslama,(noun)|fakslama,sense became empty after cleanup
+review_long_key,"fart furt, farta furta etmek",1 syns,retained proverb/idiom
+replaced_key,fi?l,fiil,fixed via data/thesaurus_fixes.tsv
+fused_dup_removed,fişlemek,fişaçmak,removed invalid fused duplicate
+self_ref_removed,fiyatlandırmak,fiyatlandırmak,removed self-reference
+fused_dup_removed,fok,ayıbalığı,removed invalid fused duplicate
+fused_dup_removed,fuel-oil,yağyakıt,removed invalid fused duplicate
+fused_dup_removed,fundagillerden,kocayemiş,removed invalid fused duplicate
+fused_dup_removed,fundagillerden,yabanmersini,removed invalid fused duplicate
+fused_dup_removed,futbol,ayaktopu,removed invalid fused duplicate
+fused_dup_removed,galaksi,gökada,removed invalid fused duplicate
+review_long_key,garip itin kuyruğu bacağı arasında gerek,1 syns,retained proverb/idiom
+replaced_syn,gâvur,hristiyan -> Hristiyan,fixed via data/thesaurus_fixes.tsv
+review_long_key,gavurun ekmeğini yiyen gavurun kılıcını çalar,1 syns,retained proverb/idiom
+fused_dup_removed,gayritabii,olağandışı,removed invalid fused duplicate
+review_long_list,gazete,25 syns: politika|ekonomi|hazırlandığı|haber|günlük betik|günce|alt yazı|basın|basma|büfe...,verified/retained
+replaced_syn,gazları,detektör -> dedektör,fixed via data/thesaurus_fixes.tsv
+replaced_syn,geçerlilik,boy bos -> boy pos,fixed via data/thesaurus_fixes.tsv
+fused_dup_removed,geçinememek,arasıolmamak,removed invalid fused duplicate
+review_long_list,geçmek,37 syns: olmak|işletmek|kalmak|devrolmak|aşmak|tükenmek|bitmek|harcamak|sönmek|yazılmak...,verified/retained
+fused_dup_removed,gelincikgillerden,kırlangıçotu,removed invalid fused duplicate
+review_long_key,gelin olmayan kızın vebali amcası oğlunun boynuna,1 syns,retained proverb/idiom
+review_long_key,gelişmiş yapılandırma ve güç arayüzü,1 syns,retained proverb/idiom
+review_long_list,geniş,30 syns: enli|yaygın|çok|vasi|hoşgörülü|rahat|engin|vâsi|aygın|aykın...,verified/retained
+review_long_list,gerçek,26 syns: hakikî|temel|başlıca|asıl|gerçeklik|realite|düşünülen|tasarımlanan|sahici|ciddî...,verified/retained
+dropped_syn,gereğince,hasebi?l,dropped via data/thesaurus_fixes.tsv
+fused_dup_removed,gereksiz,adıolmak,removed invalid fused duplicate
+fused_dup_removed,gereksiz,aklınıkaçırmak,removed invalid fused duplicate
+review_long_list,gereksiz,31 syns: yararsız|lüzumsuz|abes|abes bulmak|adı olmak|aklını kaçırmak|avukatlık|boş lâf|boşboğazlık etmek|boşuna...,verified/retained
+self_ref_removed,gestus,gestus,removed self-reference
+became_empty,gestus,(noun)|gestus,sense became empty after cleanup
+review_long_list,geveze,27 syns: lâfçı|lâfazan|zevzek|boşboğaz|atak|carcar|cırcır|çaçaron|çatlak zurna|çençen...,verified/retained
+fused_dup_removed,gibi,görünüşalmak,removed invalid fused duplicate
+replaced_syn,ginez,herhalde -> herhâlde,fixed via data/thesaurus_fixes.tsv
+review_long_list,gitmek,38 syns: ölmek|başvurmak|yapmak|çalışmak|satılmak|değerlendirmek|saymak|karşılamak|çıkmak|ulaşmak...,verified/retained
+review_long_key,giydiği yakışırken eller bakışırken,2 syns,retained proverb/idiom
+review_long_list,giysi,28 syns: giyecek|elbise|libas|çamaşır|alık|badi|çapar|çıkarmak|çul|don...,verified/retained
+replaced_syn,gizlenmiş,mahf?uz -> mahfuz,fixed via data/thesaurus_fixes.tsv
+review_long_list,gizli,26 syns: bilinmeyen|saklı|görünmez|duyurulmayan|mahrem|mestur|saklayarak|batak|bâtın|batuga...,verified/retained
+fused_dup_removed,gökdelen,göktırmalayıcı,removed invalid fused duplicate
+review_long_key,"gökyüzünde düğün var deseler, kadınlar merdiven kurmaya kalkar",2 syns,retained proverb/idiom
+fused_dup_removed,göndermek,sevketmek,removed invalid fused duplicate
+review_long_key,"gönlün yazı var, kışı var",3 syns,retained proverb/idiom
+self_ref_removed,gönüllülük,gönüllülük,removed self-reference
+review_long_list,görgüsüz,26 syns: abraş|ayak takımı|basit|çakal|dağ ayısı|dağlı|ekti|gögüdsüz|hamhalat|hıyar...,verified/retained
+review_long_list,gösterişli,49 syns: görkemli|saltanatlı|afili|ağır|ağırbaşlı|alâyişli|alaylı|alengirli|alımlı çalımlı|anlı şanlı...,verified/retained
+review_long_list,gösteriş,35 syns: şaşırtmak|çalım|kurum|görkem|abar|afi|alâyiş|alım çalım|avar|azamet...,verified/retained
+fused_dup_removed,gövde,tallıbitkiler,removed invalid fused duplicate
+review_long_list,göz,27 syns: bakış|görüş|delik|boşluk|sevgi|ilgi|bölüm|hane|çekmece|tutkular...,verified/retained
+review_long_key,gözden ırak olan gönülden de ırak olur,1 syns,retained proverb/idiom
+fused_dup_removed,gözetlemek,başınıbeklemek,removed invalid fused duplicate
+review_long_key,"göz görür, gönül ister",1 syns,retained proverb/idiom
+self_ref_removed,gram,gram,removed self-reference
+fused_dup_removed,gri,külrengi,removed invalid fused duplicate
+fused_dup_removed,gurbet,yadel,removed invalid fused duplicate
+fused_dup_removed,gururdan,başdöndürmek,removed invalid fused duplicate
+review_long_list,güçlü,67 syns: etkisi|forslu|etkili|acaralp|acarkan|ağır top|atarlı|azmi|beren|berkin...,verified/retained
+review_long_list,güç,41 syns: müşkül|çetin|zorlukla|kuvvet|fizik|takat|sınırsız|siyasî|ekonomik|ağır...,verified/retained
+review_long_list,güçsüz,"33 syns: âciz|abalı|alçak at binmeye kolay, öksüz çocuk dövmeye kolay|apışık|aygın baygın|beli bükük|bi't-tab|cansız|cudam|cüssesiz...",verified/retained
+fused_dup_removed,gülgillerden,beşparmakotu,removed invalid fused duplicate
+fused_dup_removed,gülgillerden,türbeeriği,removed invalid fused duplicate
+review_long_list,gülgillerden,28 syns: abdestbozan otu|ahlat|ahududu|alıç|armut|aslanpençesi|ayva|badem|beşparmak otu|böğürtlen...,verified/retained
+fused_dup_removed,gün batmak,güneşbatmak,removed invalid fused duplicate
+review_long_key,"güvenme varlığa, düşersin darlığa",1 syns,retained proverb/idiom
+fused_dup_removed,güveyfeneri,gelinotu,removed invalid fused duplicate
+review_long_key,"güzele köken yakışır, çirkine allar neylesin",1 syns,retained proverb/idiom
+review_long_list,güzel,90 syns: hoş|okşayıcı|aldatıcı|kandırıcı|doğru|beğenilen|iyi|adıyakşı|ahu|alımlı çalımlı...,verified/retained
+fused_dup_removed,güz,bağbozumu,removed invalid fused duplicate
+review_long_key,"hacı mekke'de, derviş tekkede",1 syns,retained proverb/idiom
+review_long_list,hafif,28 syns: yeğni|kolay|hoppa|sıkıntısız|ferah|yeğnil|cengel|ciğil|cip|göbek havası...,verified/retained
+replaced_syn,hafiye,detektif -> dedektif,fixed via data/thesaurus_fixes.tsv
+review_long_key,haklı söz haksızı bağdat'tan çevirir,1 syns,retained proverb/idiom
+replaced_syn,hâmûşî,sükunet -> sükûnet,fixed via data/thesaurus_fixes.tsv
+review_long_key,hangi taşı kaldırsan altından çıkar,2 syns,retained proverb/idiom
+review_long_list,hareketli,29 syns: canlı|devingen|müteharrik|kıpırdak|devinimli|acar|aktif|alevli|ateş parçası|cıvıl cıvıl...,verified/retained
+fused_dup_removed,hariciye,dışişleri,removed invalid fused duplicate
+review_long_key,"harman yel ile, düğün el ile",2 syns,retained proverb/idiom
+dropped_key,hasebi?l,,dropped via data/thesaurus_fixes.tsv
+normalized_syn,hastalanmak,'keyfi  bozulmak' -> 'keyfi bozulmak',normalized whitespace/soft-hyphen
+review_long_key,"hastalık kantarla girer, miskalle çıkar",1 syns,retained proverb/idiom
+review_long_key,"hasta ol benim için, öleyim senin için",1 syns,retained proverb/idiom
+normalized_syn,hasta,'sa\xadkîm' -> 'sakîm',normalized whitespace/soft-hyphen
+review_long_list,hava,32 syns: davranış|renksiz|kokusuz|gökyüzü|esinti|âlem|tarz|durum|ortam|atmosfer...,verified/retained
+fused_dup_removed,havalı,façasıolmak,removed invalid fused duplicate
+normalized_key,'hayal  gücü','hayal gücü',normalized whitespace/soft-hyphen
+review_long_key,"hayır dile eşine , hayır gele başına",1 syns,retained proverb/idiom
+review_long_key,helal kazanç ile yağlı pilav yenmez,2 syns,retained proverb/idiom
+normalized_key,'hep  beraber','hep beraber',normalized whitespace/soft-hyphen
+replaced_syn,heralda,herhalde -> herhâlde,fixed via data/thesaurus_fixes.tsv
+replaced_key,herhalde,herhâlde,fixed via data/thesaurus_fixes.tsv
+review_long_key,herkesin arşınına göre bez vermezler,1 syns,retained proverb/idiom
+review_long_key,herkesin yorulduğu yere han yapılmaz,1 syns,retained proverb/idiom
+review_long_key,"herkes sevdiğini öper, bayram da bahane",1 syns,retained proverb/idiom
+review_long_key,"her şeyin yenisi, dostun eskisi",2 syns,retained proverb/idiom
+review_long_key,her yiğidin gönlünde bir aslan yatar,1 syns,retained proverb/idiom
+fused_dup_removed,heyecanlanmak,ateşalmak,removed invalid fused duplicate
+fused_dup_removed,heyecen,çarpıntısıtutmak,removed invalid fused duplicate
+replaced_syn,hg,civa -> cıva,fixed via data/thesaurus_fixes.tsv
+replaced_syn,hıristiyan,hristiyan -> Hristiyan,fixed via data/thesaurus_fixes.tsv
+review_long_key,hıyar akçesiyle alınan eşeğin ölümü sudan olur,1 syns,retained proverb/idiom
+review_long_key,"hıyarın önü, dutun sonu",1 syns,retained proverb/idiom
+replaced_syn,hız,sür?at -> sür'at,fixed via data/thesaurus_fixes.tsv
+replaced_syn,hızlandırma,ta?cîl -> ta'cîl,fixed via data/thesaurus_fixes.tsv
+review_long_list,hızlı,28 syns: çabuk|seri|sür'atli|şiddetle|ivedilikle|uçarı|çapkın|hovarda|süratli|acul...,verified/retained
+review_long_list,hile,39 syns: dolap|oyun|desise|entrika|aldatma|düzen|dolan|afiş|al|alavere dalavere...,verified/retained
+fused_dup_removed,homoseksüel,eşcinsel,removed invalid fused duplicate
+fused_dup_removed,homoseksüellik,eşcinsellik,removed invalid fused duplicate
+self_ref_removed,horoz ibiği,horoz ibiği,removed self-reference
+review_long_key,"horoz ölür, gözü çöplükte kalır",2 syns,retained proverb/idiom
+replaced_key,hristiyan,Hristiyan,fixed via data/thesaurus_fixes.tsv
+review_long_list,huysuz,25 syns: geçimsiz|şirret|acuze|aksi|barut gibi|cadı|çakal|çamış|çarpık|çeper...,verified/retained
+fused_dup_removed,huzurevi,yaşlılaryurdu,removed invalid fused duplicate
+fused_dup_removed,hüviyet,kafakâğıdı,removed invalid fused duplicate
+fused_dup_removed,ıhlamur,ökseotu,removed invalid fused duplicate
+fused_dup_removed,ılgıncar,kuşkirazı,removed invalid fused duplicate
+review_long_key,"ısmarlama hac, hac olmaz",1 syns,retained proverb/idiom
+fused_dup_removed,ıspanakgillerden,şekerpancarı,removed invalid fused duplicate
+fused_dup_removed,ışemek,çişetmek,removed invalid fused duplicate
+review_long_key,ışığını akşamdan önce yakan sabaha çırasında yağ bulamaz,1 syns,retained proverb/idiom
+self_ref_removed,ışıkçı,ışıkçı,removed self-reference
+review_long_list,ışık,25 syns: erke|ziya|nur|şavk|mutluluk|düşünce|aydınlık|bağdu|çerağ|çıtırkı...,verified/retained
+fused_dup_removed,içinde,madensuyu,removed invalid fused duplicate
+review_long_list,iç,26 syns: mide|karın|gönül|muhteva|bâtın|kalb|vicdan|dolma|sarma|mantı...,verified/retained
+fused_dup_removed,ihracatçı,dışsatımcı,removed invalid fused duplicate
+review_long_key,"iki karılı bitten, iki analı sütten ölür",1 syns,retained proverb/idiom
+review_long_key,iki kişi başında fes yok derse başını yokla,1 syns,retained proverb/idiom
+self_ref_removed,iki terimli,iki terimli,removed self-reference
+became_empty,iki terimli,(noun)|iki terimli,sense became empty after cleanup
+fused_dup_removed,ilgilenmemek,aldırışetmemek,removed invalid fused duplicate
+review_long_list,ilig,41 syns: prens**|ünlü|tanınmış|meşhur|ilk|birinci|başlangıç|adlı|adalan|adaldı...,verified/retained
+review_long_list,iliğ,40 syns: ünlü|tanınmış|meşhur|ilk|birinci|başlangıç|adlı|adalan|adaldı|adalır...,verified/retained
+replaced_syn,ilkönce,mâ?lum -> malûm,fixed via data/thesaurus_fixes.tsv
+normalized_syn,imgeleme,'hayal  gücü' -> 'hayal gücü',normalized whitespace/soft-hyphen
+fused_dup_removed,imrenmek,gıptasınıçekmek,removed invalid fused duplicate
+self_ref_removed,imrûz,imrûz,removed self-reference
+fused_dup_removed,ince,kâğıthelvası,removed invalid fused duplicate
+review_long_list,ince,74 syns: düşünce|zarif|hafif|ayrıntılı|zayıf|tiz|enikonu|ahu|ankara tavşanı|baget...,verified/retained
+self_ref_removed,ince hastalık,ince hastalık,removed self-reference
+review_long_key,"indüksiyon, indükleme, indüklem",1 syns,retained proverb/idiom
+review_long_key,"insanın eti yenmez, derisi giyilmez; tatlı dilinden başka nesi var?",2 syns,retained proverb/idiom
+review_long_list,insan,42 syns: memelilerden|ademoğlu|adam|âdem|âdem evladı|âdemoğlu|ağaç yaprağıyla gürler|allah'ın bildiği kuldan saklanamaz|allah'ın kulu|anatomi...,verified/retained
+review_long_list,iri,33 syns: büyük|anaç|apalak|azim|balaban|balkabağı|bedük|bey armudu|cesametli|cesim...,verified/retained
+replaced_syn,isevi,hristiyan -> Hristiyan,fixed via data/thesaurus_fixes.tsv
+replaced_syn,isevî,hristiyan -> Hristiyan,fixed via data/thesaurus_fixes.tsv
+replaced_syn,islâm,müslüman -> Müslüman,fixed via data/thesaurus_fixes.tsv
+fused_dup_removed,ispinozgillerden,şakrakkuşu,removed invalid fused duplicate
+normalized_syn,isteği,'şevke  gelmek' -> 'şevke gelmek',normalized whitespace/soft-hyphen
+review_long_list,istek,26 syns: arzu|talep|şevk|allah'ını seversen|arman|dilek|engelleme|gönül|heves|ikbal...,verified/retained
+fused_dup_removed,istemek,alıcıçıkmak,removed invalid fused duplicate
+review_long_list,işaret,27 syns: belirti|im|gösterge|levha|tabelâ|alâmet|el|araz|bel|beldek...,verified/retained
+replaced_syn,iş,fi?l -> fiil,fixed via data/thesaurus_fixes.tsv
+review_long_list,iş,33 syns: çalışma|sanayi|ticaret|tarım|meslek|davranış|nakış|emek|işçilik|ustalık...,verified/retained
+replaced_key,iş],iş,fixed via data/thesaurus_fixes.tsv
+review_long_key,ite dalanmaktan çalıyı dolanmak iyidir,1 syns,retained proverb/idiom
+review_long_key,"ite ot, ata et vermek",1 syns,retained proverb/idiom
+review_long_key,"it ite buyurur, it de kuyruğuna",1 syns,retained proverb/idiom
+review_long_key,"it izi, at izine karışmak",1 syns,retained proverb/idiom
+fused_dup_removed,ivmek,adımlarınısıklaştırmak,removed invalid fused duplicate
+review_long_list,iyice,25 syns: çok|adam gibi|adamakıllı|bihakkın|bir güzel|büsbütün|domuz gibi|enikonu|evire çevire|evirip çevirmek...,verified/retained
+review_long_key,"iyi evlat babayı vezir, kötü evlat rezil eder",1 syns,retained proverb/idiom
+review_long_list,iyi,54 syns: istenilen|yararlı|yerinde|bol|kazançlı|uğurlu|hayırlı|esen|sağlıklı|uygun...,verified/retained
+fused_dup_removed,iyileştirmek,faydasınıgörmek,removed invalid fused duplicate
+review_long_key,"iyiliğe iyilik olsaydı, koca öküze bıçak olmazdı",1 syns,retained proverb/idiom
+review_long_key,"izomerleşme, izomerizasyon",1 syns,retained proverb/idiom
+review_long_key,"kabahat öldürende değil, ölendedir",1 syns,retained proverb/idiom
+fused_dup_removed,kabakgillerden,sukabağı,removed invalid fused duplicate
+fused_dup_removed,kabakgillerden,şeytanşalgamı,removed invalid fused duplicate
+self_ref_removed,kabala,kabala,removed self-reference
+fused_dup_removed,kaba,bayırturpu,removed invalid fused duplicate
+review_long_list,kaba,63 syns: özensiz|zevksiz|sakil|terbiyesi|nezaketsiz|terbiyeye|çirkin|kötü|kalça|terbiyesiz...,verified/retained
+fused_dup_removed,kabuklulardan,supiresi,removed invalid fused duplicate
+review_long_list,kaçmak,27 syns: kaçınmak|sızmak|girmek|savuşmak|sıvışmak|yaklaşmak|benzemek|andırmak|uçmak|açmak...,verified/retained
+review_long_list,kadın,25 syns: bayan|eş|sevgili|hizmetçi|avrat|zenne|hatun|cinsilatif|dişeyli|dişi...,verified/retained
+review_long_key,"kadın kocasının çarığı, anasının sarığıdır",1 syns,retained proverb/idiom
+fused_dup_removed,kafatası,kafaiçi,removed invalid fused duplicate
+self_ref_removed,kahire,kahire,removed self-reference
+became_empty,kahire,(noun)|kahire,sense became empty after cleanup
+self_ref_removed,kahve,kahve,removed self-reference
+fused_dup_removed,kalaazar,maltahumması,removed invalid fused duplicate
+fused_dup_removed,kalker,kireçtaşı,removed invalid fused duplicate
+review_long_key,"kalp kazanır, kaltaban gönenir",1 syns,retained proverb/idiom
+replaced_syn,kanaatkâr,tokgözlü -> tok gözlü,fixed via data/thesaurus_fixes.tsv
+self_ref_removed,kan beynine çıkmak,kan beynine çıkmak,removed self-reference
+review_long_key,"kanı kanla yumazlar, kanı suyla yurlar",1 syns,retained proverb/idiom
+review_long_list,kapalı,26 syns: mestur|müphem|gizli|saklı|kapısı|bulutlu|açılmamış|karanlık|açıklık|apokaliptik...,verified/retained
+review_long_list,kara,34 syns: karanlık|uğursuz|toprak|siyah|ak|esmer|kötü|sıkıntılı|leke|körlük...,verified/retained
+normalized_key,'ka\xadrar','karar',normalized whitespace/soft-hyphen
+fused_dup_removed,karbon,mantarözü,removed invalid fused duplicate
+review_long_key,kardeş kardeşin ne öldüğünü ister; ne onduğunu,1 syns,retained proverb/idiom
+fused_dup_removed,kargagillerden,leşkargası,removed invalid fused duplicate
+fused_dup_removed,karışanı,başıboşkalmak,removed invalid fused duplicate
+review_long_list,karışık,44 syns: düzensiz|dağınık|intizamsız|çalkantı|kargaşa|çapraşık|anlaşılmaz|bakkal defteri|başıbozuk|bozuk...,verified/retained
+review_long_key,karpuz kabuğuyla büyüyen eşeğin ölümü sudan olur,1 syns,retained proverb/idiom
+fused_dup_removed,kartallardan,balıkkartalı,removed invalid fused duplicate
+replaced_syn,kâr,fi?l -> fiil,fixed via data/thesaurus_fixes.tsv
+fused_dup_removed,kasım,sonteşrin,removed invalid fused duplicate
+review_long_key,"kaş ile göz, gerisi söz",1 syns,retained proverb/idiom
+review_long_list,katı,26 syns: sert|çok|taşlık|konsa|hoşgörüsüz|acımasız|merhametsiz|zalim|sulp|akustik...,verified/retained
+fused_dup_removed,katot,eksiuç,removed invalid fused duplicate
+review_long_key,"kavak, yaprağını tepeden dökerse kış çok olur",1 syns,retained proverb/idiom
+fused_dup_removed,kavrayamamak,aklıalmamak,removed invalid fused duplicate
+replaced_syn,kayyım,kayyum -> kayyım,fixed via data/thesaurus_fixes.tsv
+self_ref_removed,kayyım,kayyım,removed self-reference
+became_empty,kayyım,(noun)|kayyum,sense became empty after cleanup
+replaced_key,kayyum,kayyım,fixed via data/thesaurus_fixes.tsv
+self_ref_removed,kayyım,kayyım,removed self-reference
+became_empty,kayyım,(noun)|kayyım,sense became empty after cleanup
+self_ref_removed,kb,kb,removed self-reference
+review_long_key,keçi kurttan kurtulsa gergedan olur,1 syns,retained proverb/idiom
+review_long_key,"keçiye can kaygısı, kasaba et kaygısı",1 syns,retained proverb/idiom
+review_long_key,keçiye içki içirmişler kurdun evini sormuş,1 syns,retained proverb/idiom
+review_long_key,"kedi uzanamadığı ciğere, pis der",1 syns,retained proverb/idiom
+review_long_key,"kedi, yavrusunu yerken sıçana benzetir",1 syns,retained proverb/idiom
+fused_dup_removed,kellesini uçurmak,başınıuçurmak,removed invalid fused duplicate
+fused_dup_removed,kemirgenlerden,oklukirpi,removed invalid fused duplicate
+review_long_list,kesmek,25 syns: bıçak|parçalamak|doğramak|vermemek|kötülemek|belirtmek|kararlaştırmak|azaltmak|güçleştirmek|gidermek...,verified/retained
+fused_dup_removed,keşişleme,akçayel,removed invalid fused duplicate
+normalized_key,'keyfi  bozulmak','keyfi bozulmak',normalized whitespace/soft-hyphen
+replaced_syn,keyif hâli,çakırkeyf -> çakırkeyif,fixed via data/thesaurus_fixes.tsv
+normalized_syn,keyifsiz,'sa\xadkîm' -> 'sakîm',normalized whitespace/soft-hyphen
+replaced_syn,kırmalı,pilili -> pileli,fixed via data/thesaurus_fixes.tsv
+fused_dup_removed,kırmızı,kirazelması,removed invalid fused duplicate
+fused_dup_removed,kırmızı,türbeeriği,removed invalid fused duplicate
+review_long_key,"kısmet ise gelir hint'ten, yemen'den, kısmet değilse ne gelir elden?",1 syns,retained proverb/idiom
+review_long_list,kıynak,38 syns: ünlü|tanınmış|meşhur|pençe|adlı|adalan|adaldı|adalır|adalmış|adanır...,verified/retained
+fused_dup_removed,kızarmak,ateşbasmak,removed invalid fused duplicate
+review_long_key,"kızı gönlüne bırakırsan ya davulcuya varır , ya zurnacıya",1 syns,retained proverb/idiom
+review_long_key,kiraz dut yetişmese beni yiyenin boynunu sapıma döndürürüm demiş,1 syns,retained proverb/idiom
+fused_dup_removed,kiraz,ökseotu,removed invalid fused duplicate
+normalized_syn,kişi,'gavurun ekmeğini yiyen gavurun kılıcını ' -> 'gavurun ekmeğini yiyen gavurun kılıcını',normalized whitespace/soft-hyphen
+review_long_list,kişi,"42 syns: şahıs|insan|kimse|eş|koca|erkek|roman|dinleyen|aba vakti yaba, yaba vakti aba|adam yanıla yanıla, pehlivan yenile yenile...",verified/retained
+corrupt_line,"çalar|göz gördüğünü ister|göz görür, gönül ister|hacı mekke'de, derviş tekkede|hasta ol benim için, öleyim senin için|he",tabancanın dolusu bir kişiyi ,skipped: non-integer sense count (wrapped line)
+corrupt_line,"korkutur, boşu kırk kişiyi|vardığın yer körse gözünü kapa|yargı|yenice eleğim, seni nerelere asayım?|yılana yumuşak diye",zat,skipped: non-integer sense count (wrapped line)
+review_long_key,"kişiyi vezir eden de karısı, rezil eden de",1 syns,retained proverb/idiom
+fused_dup_removed,koalisyon,ortakyönetim,removed invalid fused duplicate
+review_long_key,"kocana göre bağla başını, harcına göre pişir aşını",1 syns,retained proverb/idiom
+fused_dup_removed,kofa,hasırotu,removed invalid fused duplicate
+fused_dup_removed,kok,kokkömürü,removed invalid fused duplicate
+review_long_list,kol,26 syns: dizi|düzen|dana|dal|kısım|branş|karakol|devriye|ekip|grup...,verified/retained
+review_long_key,"komşuda pişer, bize de düşer",1 syns,retained proverb/idiom
+fused_dup_removed,konuşmak,ağzıoynamak,removed invalid fused duplicate
+fused_dup_removed,koordinasyon,eşgüdüm,removed invalid fused duplicate
+corrupt_line,korelasyon,,skipped: missing pipe in header
+corrupt_key,(noun),,skipped: empty or POS-like key
+fused_dup_removed,korkmak,aklıgitmek,removed invalid fused duplicate
+normalized_syn,korkmamak,'pabuç  bırakmamak' -> 'pabuç bırakmamak',normalized whitespace/soft-hyphen
+review_long_list,korku,36 syns: kaygı|üzüntü|tehlike|muhatara|çekingenlik|büzülmek|çekinmek|dehşet|dili dolaşmak|dili tutulmak...,verified/retained
+review_long_list,korumak,33 syns: savunmak|tehlikeli|karşılamak|arkalamak|beklemek|duldalamak|duldalanmak|emniyet altına almak|esirgemek|görüp gözetmek...,verified/retained
+fused_dup_removed,kovmak,alaşağıetmek,removed invalid fused duplicate
+fused_dup_removed,kovmak,dışarıatmak,removed invalid fused duplicate
+review_long_list,kovmak,30 syns: savmak|izlemek|kovalamak|uzaklaştırmak|aforoz etmek|aforozlamak|alaşağı etmek|atmak|bohçasını koltuğuna vermek|defetmek...,verified/retained
+review_long_key,"koyun can derdinde, kasap et derdinde",1 syns,retained proverb/idiom
+review_long_key,"koyun can derdinde, kasap yağ derdinde",1 syns,retained proverb/idiom
+review_long_key,"koyunu yüze yetir, el onu bine yetirir",1 syns,retained proverb/idiom
+fused_dup_removed,kozmonot,uzayadamı,removed invalid fused duplicate
+fused_dup_removed,kök,tallıbitkiler,removed invalid fused duplicate
+review_long_key,köpek suya düşmeyince yüzmeyi öğrenmez,1 syns,retained proverb/idiom
+review_long_key,köprüyü geçinceye kadar ayıya dayı derler,1 syns,retained proverb/idiom
+review_long_list,kötü,77 syns: istenilmeyen|fena|zararlı|tehlikeli|korku|az|yetersiz|beğenilmeyen|yararsız|aşırı...,verified/retained
+fused_dup_removed,kravat,boyunbağı,removed invalid fused duplicate
+fused_dup_removed,kulağın,kulakkepçesi,removed invalid fused duplicate
+self_ref_removed,kural dışı,kural dışı,removed self-reference
+fused_dup_removed,kuşatmak,etrafınıalmak,removed invalid fused duplicate
+review_long_list,kuvvetli,29 syns: zorlu|şiddetli|sağlam|keskin|inandırıcı|önemli|saygın|nüfuzlu|üstün|etkili...,verified/retained
+review_long_list,kuvvet,25 syns: takat|güç|şiddet|zor|cebir|yetke|erk|nüfuz|tahammül|mukavemet...,verified/retained
+fused_dup_removed,kuyruksallayangillerden,incirkuşu,removed invalid fused duplicate
+fused_dup_removed,kuyruksallayan,yontkuşu,removed invalid fused duplicate
+review_long_list,küçük,60 syns: boyutları|değersiz|önemsiz|kısık|eni|bayağı|büyümesini|çocuk|yaş|makam...,verified/retained
+self_ref_removed,küçümsemek,küçümsemek,removed self-reference
+fused_dup_removed,küfürbaz,ağzıbozuk,removed invalid fused duplicate
+review_long_list,külüg,38 syns: ünlü|meşhur|hızlı|seri|adlı|adalan|adaldı|adalır|adalmış|adanır...,verified/retained
+review_long_list,külük,38 syns: ünlü|meşhur|hızlı|seri|adlı|adalan|adaldı|adalır|adalmış|adanır...,verified/retained
+normalized_syn,lâf taşımak,'lâkırdı  taşımak' -> 'lâkırdı taşımak',normalized whitespace/soft-hyphen
+normalized_key,'lâkırdı  taşımak','lâkırdı taşımak',normalized whitespace/soft-hyphen
+normalized_syn,lehçe,'zeba\xadn' -> 'zeban',normalized whitespace/soft-hyphen
+normalized_syn,lehçeleri,'li\xadsânları' -> 'lisânları',normalized whitespace/soft-hyphen
+fused_dup_removed,lenf,akkan,removed invalid fused duplicate
+fused_dup_removed,lengüist,dilbilimci,removed invalid fused duplicate
+replaced_syn,lepra,cüzam -> cüzzam,fixed via data/thesaurus_fixes.tsv
+normalized_syn,lisan,'zeba\xadn' -> 'zeban',normalized whitespace/soft-hyphen
+normalized_key,'li\xadsânları','lisânları',normalized whitespace/soft-hyphen
+fused_dup_removed,litografi,taşbasması,removed invalid fused duplicate
+fused_dup_removed,litografya,taşbasması,removed invalid fused duplicate
+fused_dup_removed,litosfer,taşyuvarı,removed invalid fused duplicate
+fused_dup_removed,lokomotif,demiryolu,removed invalid fused duplicate
+self_ref_removed,lüfer,lüfer,removed self-reference
+normalized_syn,lügat,'zeba\xadn' -> 'zeban',normalized whitespace/soft-hyphen
+replaced_key,mahf?uz,mahfuz,fixed via data/thesaurus_fixes.tsv
+self_ref_removed,mahkeme,mahkeme,removed self-reference
+replaced_key,makina,makine,fixed via data/thesaurus_fixes.tsv
+self_ref_removed,makine,makine,removed self-reference
+became_empty,makine,(noun)|makine,sense became empty after cleanup
+replaced_syn,makine,makina -> makine,fixed via data/thesaurus_fixes.tsv
+self_ref_removed,makine,makine,removed self-reference
+fused_dup_removed,malakit,bakırtaşı,removed invalid fused duplicate
+replaced_key,mâ?lum,malûm,fixed via data/thesaurus_fixes.tsv
+fused_dup_removed,manda,susığırı,removed invalid fused duplicate
+review_long_key,"martta sürmez, eylülde ekmezsen sabanı bırak",1 syns,retained proverb/idiom
+replaced_syn,maslahat,iş] -> iş,fixed via data/thesaurus_fixes.tsv
+replaced_syn,maslahat,[[mesele -> mesele,fixed via data/thesaurus_fixes.tsv
+replaced_syn,mayınları,detektör -> dedektör,fixed via data/thesaurus_fixes.tsv
+replaced_key,men\'etmek,men'etmek,fixed via data/thesaurus_fixes.tsv
+review_long_key,mert çingene övünmek için hırsızlığını anlatır,1 syns,retained proverb/idiom
+fused_dup_removed,mesane,sidiktorbası,removed invalid fused duplicate
+review_long_list,meşhur,36 syns: ünlü|tanınmış|angın|abdan|adalır|adanır|adıktı|adın|adıvar|angış...,verified/retained
+fused_dup_removed,meşime,döleşi,removed invalid fused duplicate
+fused_dup_removed,meteor,akanyıldız,removed invalid fused duplicate
+review_long_key,"meyhaneciden kefil istemişler,bozacıyı göstermiş",1 syns,retained proverb/idiom
+self_ref_removed,mızıldanmak,mızıldanmak,removed self-reference
+self_ref_removed,mızıldanma,mızıldanma,removed self-reference
+fused_dup_removed,mihenk,denektaşı,removed invalid fused duplicate
+fused_dup_removed,mika,evrenpulu,removed invalid fused duplicate
+fused_dup_removed,miktarı,aşağıdüşmek,removed invalid fused duplicate
+review_long_key,minareyi yaptırmayan yerden bitmiş sanır,1 syns,retained proverb/idiom
+review_long_key,"miras helal, hele al demişler",1 syns,retained proverb/idiom
+review_long_key,misafirin umduğu ev sahibine iki övün olur,1 syns,retained proverb/idiom
+review_long_key,"misafir misafiri istemez , ev sahibi ikisini de",1 syns,retained proverb/idiom
+review_long_key,misafir umduğunu değil bulduğunu yer,1 syns,retained proverb/idiom
+self_ref_removed,monofiletik,monofiletik,removed self-reference
+became_empty,monofiletik,(noun)|monofiletik,sense became empty after cleanup
+replaced_syn,muadil,eşdeğer -> eş değer,fixed via data/thesaurus_fixes.tsv
+normalized_key,'muazzep  olmak','muazzep olmak',normalized whitespace/soft-hyphen
+replaced_syn,muhammedî,müslüman -> Müslüman,fixed via data/thesaurus_fixes.tsv
+normalized_syn,muhayyile,'hayal  gücü' -> 'hayal gücü',normalized whitespace/soft-hyphen
+fused_dup_removed,mukavva,elişi,removed invalid fused duplicate
+fused_dup_removed,mutariza,yayayraç,removed invalid fused duplicate
+review_long_list,mutlu,25 syns: ongun|mes'ut|abat|abin|ağzı kulaklarında|ak|arızasız|bahtiyar|bahtlı|berhudar...,verified/retained
+fused_dup_removed,mübarekdikeni,şevketotu,removed invalid fused duplicate
+fused_dup_removed,mühresenk,balgamtaşı,removed invalid fused duplicate
+replaced_syn,mü'min,müslüman -> Müslüman,fixed via data/thesaurus_fixes.tsv
+replaced_syn,mümin,müslüman -> Müslüman,fixed via data/thesaurus_fixes.tsv
+fused_dup_removed,müsadere,zoralım,removed invalid fused duplicate
+replaced_syn,müslim,müslüman -> Müslüman,fixed via data/thesaurus_fixes.tsv
+replaced_key,müslüman,Müslüman,fixed via data/thesaurus_fixes.tsv
+review_long_key,müslüman mahallesinde salyangoz satmak,1 syns,retained proverb/idiom
+fused_dup_removed,müzayede,açıkartırma,removed invalid fused duplicate
+review_long_key,nalını sökmek için ölmüş eşek aramak,1 syns,retained proverb/idiom
+replaced_syn,nasranî,hristiyan -> Hristiyan,fixed via data/thesaurus_fixes.tsv
+review_long_key,"ne oldum dememeli, ne olacağım demeli",1 syns,retained proverb/idiom
+review_long_key,"nerde çokluk, orda bokluk",1 syns,retained proverb/idiom
+review_long_list,neşeli,30 syns: sevinçli|keyifli|şen|bayram havası|cavıldak|cıvıl cıvıl|çağanaklı|çalgılı çağanaklı|eğlenme|eğlenmek...,verified/retained
+replaced_key,nev?an,nev'an,fixed via data/thesaurus_fixes.tsv
+fused_dup_removed,nisap,yetersayı,removed invalid fused duplicate
+review_long_list,nitelik,"27 syns: vasıf|keyfiyet|kalite|bireyi|kalite, vasıf|az|belirteç|benzer|boyut|cins cibilliyet...",verified/retained
+fused_dup_removed,niyetinden,aklınıçelmek,removed invalid fused duplicate
+self_ref_removed,norveççe,norveççe,removed self-reference
+review_long_key,"nötralize etme, nötürleştirme",1 syns,retained proverb/idiom
+review_long_key,"nush ile uslanmayanın hakkı tekrir, tekrir ile uslanmayanın hakkı kötektir",1 syns,retained proverb/idiom
+self_ref_removed,o,o,removed self-reference
+review_long_key,"oğlan atadan öğrenir sofra açmayı, kız anadan öğrenir biçki biçmeyi",1 syns,retained proverb/idiom
+review_long_key,"oğlan doğurdum, oydu beni; kız doğurdum, soydu beni",2 syns,retained proverb/idiom
+fused_dup_removed,okşamak,arkasınısıvamak,removed invalid fused duplicate
+review_long_key,"olan dört bağlar, olmayan dert bağlar",1 syns,retained proverb/idiom
+fused_dup_removed,olayların,dışavurumculuk,removed invalid fused duplicate
+review_long_list,olgun,36 syns: kâmil|ağırbaş|baba adam|babacan|bolgan|bulagan|bulgan|cetik|çigil|dulak...,verified/retained
+fused_dup_removed,oligarşi,takımerki,removed invalid fused duplicate
+review_long_list,olmak,32 syns: dönüşmek|uymak|yitirmek|tutulmak|makam|edinmek|yetişmek|olgunlaşmak|hazırlanmak|bulunmak...,verified/retained
+fused_dup_removed,orak böceği,ağustosböceği,removed invalid fused duplicate
+normalized_key,'or\xadtada','ortada',normalized whitespace/soft-hyphen
+fused_dup_removed,osmanlılarda,kapıkulu,removed invalid fused duplicate
+review_long_key,oynamasını bilmeyen gelin yerim dar demiş,1 syns,retained proverb/idiom
+review_long_list,oyun,30 syns: kumar|temsil|piyes|hile|düzen|desise|entrika|al|baziçe|dalavere...,verified/retained
+review_long_list,öfke,26 syns: engelleme|kızgınlık|hışım|hiddet|gazap|ah|ateş|celâl|çılgına dönmek|dinine yandığım...,verified/retained
+fused_dup_removed,öfkelenmek,ateşalmak,removed invalid fused duplicate
+fused_dup_removed,öfkelenmek,ayranıkabarmak,removed invalid fused duplicate
+review_long_list,öfkelenmek,32 syns: kızmak|alev almak|asabîleşmek|ateş almak|ayranı kabarmak|babalanmak|başına kan çıkmak|celâllenmek|cinlenmek|cinleri başına toplanmak...,verified/retained
+fused_dup_removed,öfkesini,gazabınıyenmek,removed invalid fused duplicate
+review_long_key,öküze boyunduruğunu kuyruğundan vurmak,1 syns,retained proverb/idiom
+fused_dup_removed,öküzgözü,mastıçiçeği,removed invalid fused duplicate
+normalized_syn,ölmek,'tahtalıköyü ' -> 'tahtalıköyü',normalized whitespace/soft-hyphen
+fused_dup_removed,ölmek,canıçıkmak,removed invalid fused duplicate
+fused_dup_removed,ölmek,çıngırağıçekmek,removed invalid fused duplicate
+review_long_list,ölmek,67 syns: değerini|geçerliğini|kullanılmamak|can vermek|gebermek|nalları dikmek|adres değiştirmek|bir avuç toprak olmak|bir hâl olmak|bir seksen uzanmak...,verified/retained
+corrupt_line,boylamak|telef olmak|toprak olmak|vefat etmek|yürümek|zartayı çekmek,zıbarmak,skipped: non-integer sense count (wrapped line)
+self_ref_removed,ölmez çiçek,ölmez çiçek,removed self-reference
+review_long_key,"ölüm ölüm de, hırlamaya ne borcum var?",3 syns,retained proverb/idiom
+review_long_key,"ölürse yer beğensin, kalırsa el beğensin",1 syns,retained proverb/idiom
+review_long_list,önemsiz,26 syns: ehemmiyetsiz|arka plânda|bir bardak suda fırtına koparmak|cavalacoz|çurçur|değersiz|derme çatma|ham hum|hırdavat|hiçten...,verified/retained
+fused_dup_removed,öngörmek,derpişetmek,removed invalid fused duplicate
+fused_dup_removed,önlemek,ardınıkesmek,removed invalid fused duplicate
+normalized_key,'ön\xadleme','önleme',normalized whitespace/soft-hyphen
+review_long_key,"önüne geleni kapar, ardına geleni teper",2 syns,retained proverb/idiom
+fused_dup_removed,ördekgillerden,yabanördeği,removed invalid fused duplicate
+fused_dup_removed,övmek,arkasınısıvamak,removed invalid fused duplicate
+review_long_list,öz,30 syns: dere|çay|nefis|derun|künh|zübde|kendi|zat|hulâsa|hafif...,verified/retained
+fused_dup_removed,özenmek,gıptasınıçekmek,removed invalid fused duplicate
+fused_dup_removed,öz geçmiş,yaşamöyküsü,removed invalid fused duplicate
+normalized_key,'pabuç  bırakmamak','pabuç bırakmamak',normalized whitespace/soft-hyphen
+replaced_syn,palazlanmak,[kaz -> kaz,fixed via data/thesaurus_fixes.tsv
+fused_dup_removed,papatya,yoğurtçiçeği,removed invalid fused duplicate
+review_long_key,"para isteme benden, buz gibi soğurum senden",1 syns,retained proverb/idiom
+review_long_list,para,"29 syns: kazanç|nakit|akçanın iyisi kesede duran, bahçanın iyisi eve yakın olan|bağış yapmak|banker|cüzdan|dağer|dipsiz kile, boş ambar|dünyalık|finans...",verified/retained
+fused_dup_removed,parankima,özekdoku,removed invalid fused duplicate
+review_long_key,parayı domuzun boynuna takmışlar da domuz ağa! diye çağırmışlar,1 syns,retained proverb/idiom
+review_long_list,parlak,60 syns: parlayan|ışıldayan|abgun|ak pak|alüminyum|ankara tavşanı|aybala|aydın|balkı|balkın...,verified/retained
+fused_dup_removed,patavatsız,delidolu,removed invalid fused duplicate
+normalized_key,'paye  vermek','paye vermek',normalized whitespace/soft-hyphen
+fused_dup_removed,pazı,yabanpancarı,removed invalid fused duplicate
+self_ref_removed,peri peyker,peri peyker,removed self-reference
+fused_dup_removed,peşini bırakmamak,ardınıbırakmamak,removed invalid fused duplicate
+replaced_key,pilili,pileli,fixed via data/thesaurus_fixes.tsv
+self_ref_removed,pirpiri,pirpiri,removed self-reference
+review_long_key,"polarimetre, kutupölçer",1 syns,retained proverb/idiom
+replaced_syn,polis hafiyesi,detektif -> dedektif,fixed via data/thesaurus_fixes.tsv
+self_ref_removed,po,po,removed self-reference
+fused_dup_removed,potansiyel,gizilgüç,removed invalid fused duplicate
+fused_dup_removed,psikolojik,ruhbilimsel,removed invalid fused duplicate
+fused_dup_removed,pulluklarda,kulakdemiri,removed invalid fused duplicate
+review_long_list,rahat,28 syns: huzur|sıkıntı|üzüntü|aldırmaz|gamsız|kolaylıkla|abat|ak|arızasız|asude...,verified/retained
+fused_dup_removed,rahim,dölyatağı,removed invalid fused duplicate
+fused_dup_removed,rakı,aslansütü,removed invalid fused duplicate
+self_ref_removed,raziye,raziye,removed self-reference
+became_empty,raziye,(noun)|raziye,sense became empty after cleanup
+replaced_syn,reaya,hristiyan -> Hristiyan,fixed via data/thesaurus_fixes.tsv
+fused_dup_removed,rüzgâr,baştutamamak,removed invalid fused duplicate
+fused_dup_removed,safir,gökyakut,removed invalid fused duplicate
+review_long_list,saf,47 syns: katışıksız|dizi|sıra|katıksız|arı|halis|has|temiz|pak|pür...,verified/retained
+replaced_key,sağladığıyarar,sağladığı yarar,fixed via data/thesaurus_fixes.tsv
+replaced_syn,sağladığı yarar,aldığıabdest ürküttüğü kurbağaya değmemek -> aldığı abdest ürküttüğü kurbağaya değmemek,fixed via data/thesaurus_fixes.tsv
+review_long_list,sağlam,42 syns: dayanıklı|yıkılmaz|bozulmamış|sağlıklı|sıhhatli|güvenilir|gerçek|muhakkak|akva|berik...,verified/retained
+fused_dup_removed,sakalın,bamteli,removed invalid fused duplicate
+normalized_key,'sa\xadkîm','sakîm',normalized whitespace/soft-hyphen
+review_long_list,sakin,30 syns: durgun|kımıldamayan|dingin|huysuzluğu|durağan|tedirginliği|sessiz|sekene|agunmuş|algur...,verified/retained
+replaced_syn,saklanılmış,mahf?uz -> mahfuz,fixed via data/thesaurus_fixes.tsv
+replaced_syn,saklanmış,mahf?uz -> mahfuz,fixed via data/thesaurus_fixes.tsv
+self_ref_removed,salyane,salyane,removed self-reference
+fused_dup_removed,samimiyet,açıkyüreklilik,removed invalid fused duplicate
+fused_dup_removed,sam,samyeli,removed invalid fused duplicate
+fused_dup_removed,sansargillerden,susamuru,removed invalid fused duplicate
+fused_dup_removed,sansür,sıkıdenetim,removed invalid fused duplicate
+replaced_syn,san,unvan -> ünvan,fixed via data/thesaurus_fixes.tsv
+self_ref_removed,sarı humma,sarı humma,removed self-reference
+became_empty,sarı humma,(noun)|sarı humma,sense became empty after cleanup
+replaced_syn,sarımsak yemedim ki ağzım koksun,?kötü -> kötü,fixed via data/thesaurus_fixes.tsv
+replaced_syn,sarı,akça armudu -> akçaarmut,fixed via data/thesaurus_fixes.tsv
+fused_dup_removed,sarkıt,damlataş,removed invalid fused duplicate
+review_long_key,"say beni, sayayım seni",1 syns,retained proverb/idiom
+dropped_key,s?e,,dropped via data/thesaurus_fixes.tsv
+fused_dup_removed,semantik,anlambilimsel,removed invalid fused duplicate
+fused_dup_removed,seminer,topluçalışım,removed invalid fused duplicate
+fused_dup_removed,semizotugillerden,ipekçiçeği,removed invalid fused duplicate
+review_long_key,"sen ağa ben ağa, bu ineği kim sağa",1 syns,retained proverb/idiom
+review_long_key,"sen işten korkma, iş senden korksun",1 syns,retained proverb/idiom
+review_long_list,sert,60 syns: katı|etkili|hırçın|öfkeli|hiddetli|sıkı|çarpıcı|keskin|bağışlaması|ters...,verified/retained
+fused_dup_removed,sessiz,başınıdinlemek,removed invalid fused duplicate
+review_long_list,sessiz,34 syns: ünsüz|suskun|sûkûtî|ses|ağızsız|asude|başına vur elinden ekmeğini al|başını dinlemek|bir katar deveyi bir eşek yeder|durgun...,verified/retained
+review_long_list,sevgili,30 syns: sevilen|dost|yar|yavuklu|yâr|aftos|arkadaş|aygen|aziz|başbağ...,verified/retained
+review_long_list,sevimli,29 syns: şirin|anacık|babacık|can|can olmak|cana yakın|cansu|cici|eldem|gülek...,verified/retained
+review_long_list,sevinç,27 syns: ağlamak|bayram|çatlamak|dili tutulmak|ferah|heyecan|kıvanç|kökteş|kutlamak|memnuniyet...,verified/retained
+self_ref_removed,sıcakça,sıcakça,removed self-reference
+became_empty,sıcakça,(noun)|sıcakça,sense became empty after cleanup
+fused_dup_removed,sıçangillerden,tarlafaresi,removed invalid fused duplicate
+fused_dup_removed,sıfat,önad,removed invalid fused duplicate
+review_long_list,sıkıntı,72 syns: cefa|eziyet|işsizlik|tekdüzelik|meşakkat|mihnet|sorun|problem|mesele|darlık...,verified/retained
+review_long_list,sıkıntılı,25 syns: kasvetli|meşakkatli|mukassî|ağırlık|boğunuk|bozuk|bungun|bunlu|dar|dumanlı...,verified/retained
+fused_dup_removed,sıracagillerden,sıracaotu,removed invalid fused duplicate
+review_long_list,sıra,28 syns: dizi|dershane|düzen|arkası|arkasından|önünden|yanından|beraberinde|aralık|ayağına getirmek...,verified/retained
+fused_dup_removed,sırnaşmak,asıntıolmak,removed invalid fused duplicate
+self_ref_removed,sırtüstü,sırtüstü,removed self-reference
+fused_dup_removed,sinema,beyazperde,removed invalid fused duplicate
+fused_dup_removed,sitteisevir,öküzsoğuğu,removed invalid fused duplicate
+replaced_syn,soğan yemedim ki ağzım koksun,?kötü -> kötü,fixed via data/thesaurus_fixes.tsv
+review_long_list,soğan,29 syns: zambakgillerden|çiğdem|lâle|zambak|batırık|bulgur çorbası|büryan pilâvı|cücük|çentmek|çiğ köfte...,verified/retained
+fused_dup_removed,sonbahar,bağbozumu,removed invalid fused duplicate
+fused_dup_removed,son,döleşi,removed invalid fused duplicate
+review_long_list,soylu,26 syns: asil|necip|kişizade|aristokrat|asilzade|aykan|bitev|boyluğ|çanga|çıntay...,verified/retained
+review_long_list,soysal,40 syns: uygar|medeni|ünlü|meşhur|soylu|asil|adlı|adalan|adaldı|adalır...,verified/retained
+review_long_list,söylemek,30 syns: türkü|yazmak|düzmek|anlatmak|hatırlatmak|şarkı|demek|konuşmak|ağzına almak|atmak...,verified/retained
+review_long_key,"söz biliyorsan söyle, inansınlar; bilmiyorsan söyleme, seni bir adam sansınlar",1 syns,retained proverb/idiom
+review_long_list,söz,32 syns: kelime|sözcük|söylenti|güfte|lâkırdı|kelâm|kavil|lakırtı|kelam|laf...,verified/retained
+review_long_key,"söz var, iş bitirir; söz var, baş yitirir",1 syns,retained proverb/idiom
+review_long_key,"spektrograf, tayfçizer",1 syns,retained proverb/idiom
+review_long_key,"spektroskopi, tayfölçüm",1 syns,retained proverb/idiom
+fused_dup_removed,spektroskopi,tayfölçümü,removed invalid fused duplicate
+review_long_key,"spektroskop, tayfölçer",1 syns,retained proverb/idiom
+normalized_syn,sual-i mukaddere cevap,'ön\xadleme' -> 'önleme',normalized whitespace/soft-hyphen
+review_long_key,"su küçüğün, sofra büyüğün",1 syns,retained proverb/idiom
+replaced_syn,sultan,müslüman -> Müslüman,fixed via data/thesaurus_fixes.tsv
+review_long_list,su,36 syns: sutaşı|yön|taraf|cihat|yan|renksiz|kokusuz|deniz|akarsu|meyve...,verified/retained
+review_long_key,"suyu getiren de bir, testiyi kıran da",2 syns,retained proverb/idiom
+review_long_key,"suyu havana koy, döv döv yine su",1 syns,retained proverb/idiom
+self_ref_removed,süje,süje,removed self-reference
+replaced_key,sükun,sükûn,fixed via data/thesaurus_fixes.tsv
+replaced_key,sükunet,sükûnet,fixed via data/thesaurus_fixes.tsv
+fused_dup_removed,süngerimsi,mantarağacı,removed invalid fused duplicate
+fused_dup_removed,süprüntü,çerçöp,removed invalid fused duplicate
+replaced_key,sür?at,sür'at,fixed via data/thesaurus_fixes.tsv
+review_long_list,sürekli,35 syns: devamlı|daima|aralıksız|baki|baki kalmak|bugur|daim|daimî|dır dır|durmadan...,verified/retained
+review_long_list,sürmek,28 syns: sıvaştırmak|uzatmak|dokundurmak|değdirmek|oturduğu|nefyetmek|bitmek|yeşermek|aylamak|cereyan etmek...,verified/retained
+self_ref_removed,süt dişi,süt dişi,removed self-reference
+became_empty,süt dişi,(noun)|süt dişi,sense became empty after cleanup
+fused_dup_removed,sütleğengillerden,çubukağacı,removed invalid fused duplicate
+fused_dup_removed,şahap,akanyıldız,removed invalid fused duplicate
+review_long_key,"şahin küçük, et yer; deve büyük, ot yer",1 syns,retained proverb/idiom
+fused_dup_removed,şamandıra,yüzertop,removed invalid fused duplicate
+dropped_syn,şan,hasebi?l,dropped via data/thesaurus_fixes.tsv
+review_long_key,şaşı çakır demektense kör de de kurtul,1 syns,retained proverb/idiom
+fused_dup_removed,şaşırmak,aklıdurmak,removed invalid fused duplicate
+fused_dup_removed,şaşırmak,aklıgitmek,removed invalid fused duplicate
+fused_dup_removed,şaşırmak,aklıkarışmak,removed invalid fused duplicate
+review_long_list,şaşırmak,30 syns: doğru|abliyi kaçırmak|acebe kalmak|aklı durmak|aklı durmak götü tavana vurmak|aklı durmak kıçı tavana vurmak|aklı gitmek|aklı karışmak|allak bullak olmak|apışıp kalmak...,verified/retained
+self_ref_removed,şatır,şatır,removed self-reference
+review_long_key,şecaat arz ederken merdikıptı sirkatin söyler,1 syns,retained proverb/idiom
+self_ref_removed,şekerciboyası,şekerciboyası,removed self-reference
+normalized_key,'şere\xadf','şeref',normalized whitespace/soft-hyphen
+normalized_key,'şevke  gelmek','şevke gelmek',normalized whitespace/soft-hyphen
+fused_dup_removed,şevketibostan,şevketotu,removed invalid fused duplicate
+normalized_key,'şid\xaddetli','şiddetli',normalized whitespace/soft-hyphen
+fused_dup_removed,şiddetli,ateşpüskürmek,removed invalid fused duplicate
+review_long_list,şiddetli,25 syns: zorlu|sert|hızlı|aşırı|acı|akut|alevli|ateş püskürmek|azılı|bora gibi...,verified/retained
+fused_dup_removed,şimiotropizm,kimyadoğrulumu,removed invalid fused duplicate
+fused_dup_removed,şirk koşmak,eşkoşmak,removed invalid fused duplicate
+fused_dup_removed,şufa,önalım,removed invalid fused duplicate
+normalized_key,'şu\xadur','şuur',normalized whitespace/soft-hyphen
+review_long_key,tabak sevdiği deriyi yerden yere çarpar,1 syns,retained proverb/idiom
+review_long_key,"tabancanın dolusu bir kişiyi korkutur, boşu kırk kişiyi",1 syns,retained proverb/idiom
+replaced_key,ta?cîl,ta'cîl,fixed via data/thesaurus_fixes.tsv
+review_long_list,tam,25 syns: gerçek|yetkin|kusursuz|eksiksiz|kesintisiz|bütün|tüm|ehliyetli|tıpkı|aynı...,verified/retained
+review_long_list,tanıl,37 syns: ünlü|tanınmış|meşhur|adlı|adalan|adaldı|adalır|adalmış|adanır|abdan...,verified/retained
+fused_dup_removed,tanımak,bilişçıkmak,removed invalid fused duplicate
+fused_dup_removed,tanınmak,adıduyulmak,removed invalid fused duplicate
+review_long_list,tanınmış,39 syns: ünlü|abdan|adalır|adanır|adıktı|adın|adıvar|adlı|admış|angış...,verified/retained
+review_long_list,tanıp,37 syns: ünlü|tanınmış|meşhur|adlı|adalan|adaldı|adalır|adalmış|adanır|abdan...,verified/retained
+review_long_list,tanır,37 syns: ünlü|tanınmış|meşhur|adlı|adalan|adaldı|adalır|adalmış|adanır|abdan...,verified/retained
+review_long_list,tanrı,31 syns: ilâh|allah|yehova|hayvan|resim|put|allah sevdiğine dert verir|allah son gürlüğü versin|allah uçamayan kuşa alçacık dal verir|cebbar...,verified/retained
+review_long_list,taraf,29 syns: yön|yan|yöre|ön|arka|sağ|sol|üst|doğrultu|yer...,verified/retained
+review_long_key,tarlada izi olmayanın harmanında yüzü olmaz,1 syns,retained proverb/idiom
+review_long_key,"tarlanın iyisi suya yakın, daha iyisi eve yakın",2 syns,retained proverb/idiom
+review_long_key,"tarlayı düz al, kadını kız al",1 syns,retained proverb/idiom
+review_long_list,taş,25 syns: dama|kemik|tariz|bilye|boncuk|çakmak|çepelli|daş|dolgucu|el arabası...,verified/retained
+fused_dup_removed,taşkırangillerden,taşkırançiçeği,removed invalid fused duplicate
+fused_dup_removed,taşkırangillerden,taşkıranotu,removed invalid fused duplicate
+review_long_key,tatlı dil yılanı deliğinden çıkarır,3 syns,retained proverb/idiom
+fused_dup_removed,tatlı,türbeeriği,removed invalid fused duplicate
+review_long_key,tekdir ile uslanmayanın hakkı kötektir,1 syns,retained proverb/idiom
+replaced_key,te?kîd,te'kîd,fixed via data/thesaurus_fixes.tsv
+review_long_list,tek,27 syns: yalnız|hareketsiz|uslu|biricik|yegâne|yalnızca|salt|sadece|hiç|hiçbir...,verified/retained
+fused_dup_removed,telâşlanmak,ateşalmak,removed invalid fused duplicate
+fused_dup_removed,telekinezi,uzadevim,removed invalid fused duplicate
+review_long_key,tembele iş buyur sana akıl ögretsin,1 syns,retained proverb/idiom
+review_long_key,"tembele kapını ört demişler, yel eser örter demiş",1 syns,retained proverb/idiom
+normalized_key,'te\xadmiz','temiz',normalized whitespace/soft-hyphen
+review_long_list,temiz,58 syns: kirli|lekeli|pis|pak|yanlışsız|necip|nezih|iyi|düzgün|adamakıllı...,verified/retained
+review_long_key,"tencere dibin kara, seninki benden kara",1 syns,retained proverb/idiom
+fused_dup_removed,tenis,alantopu,removed invalid fused duplicate
+fused_dup_removed,teolog,tanrıbilimci,removed invalid fused duplicate
+review_long_key,"teorik kimya, nazarî kimya",1 syns,retained proverb/idiom
+review_long_key,"terziye dinlen demişler, ayağa kalkmış",1 syns,retained proverb/idiom
+fused_dup_removed,teşrinisani,sonteşrin,removed invalid fused duplicate
+fused_dup_removed,tetanos,kazıklıhumma,removed invalid fused duplicate
+review_long_key,"teyze, ana yarısıdır",1 syns,retained proverb/idiom
+self_ref_removed,tilki,tilki,removed self-reference
+review_long_key,"tilkinin dönüp geleceği yer, kürkçü dükkanıdır",1 syns,retained proverb/idiom
+fused_dup_removed,tiroit,kalkanbezi,removed invalid fused duplicate
+replaced_syn,titr,unvan -> ünvan,fixed via data/thesaurus_fixes.tsv
+review_long_list,tiyatro,26 syns: dram|komedi|balkon|büvet|dekor|dekoratör|gösterim|gösterme hakkı|halk matinesi|ışıkçı...,verified/retained
+replaced_key,tokgözlü,tok gözlü,fixed via data/thesaurus_fixes.tsv
+self_ref_removed,tok gözlü,tok gözlü,removed self-reference
+became_empty,tok gözlü,(noun)|tok gözlü,sense became empty after cleanup
+review_long_list,tor,26 syns: toy|yabanî|olgunlaşmamış|ham|görgüsüz|çekingen|utangaç|acemi|mevki|mertebe...,verified/retained
+review_long_list,toy,28 syns: şölen|ziyafet|toygillerden|em|ilaç|doyum|doyumluluk|ordu|genç|gençlik...,verified/retained
+review_long_list,turpgillerden,26 syns: alabaş|çalgıcı otu|çivit otu|çobançantası|deli otu|frenk menekşesi|horozcuk otu|kara turp|karaturp|karnabahar...,verified/retained
+replaced_syn,turum,sükunet -> sükûnet,fixed via data/thesaurus_fixes.tsv
+fused_dup_removed,turunçgillerden,mantarağacı,removed invalid fused duplicate
+review_long_list,tutmak,52 syns: alıkoymak|kaplamak|başlamak|sürmek|kayıt|zabıt|sunmak|izlemek|bırakmamak|yönelmek...,verified/retained
+fused_dup_removed,tutuşmak,ateşalmak,removed invalid fused duplicate
+fused_dup_removed,tutuşturmak,ateşvermek,removed invalid fused duplicate
+fused_dup_removed,tükenmek,ardıkesilmek,removed invalid fused duplicate
+fused_dup_removed,tükenmek,arkasıkesilmek,removed invalid fused duplicate
+fused_dup_removed,uğraştırmak,başağrısıolmak,removed invalid fused duplicate
+fused_dup_removed,uğraştırmak,başınıağrıtmak,removed invalid fused duplicate
+fused_dup_removed,ulaç,bağfiil,removed invalid fused duplicate
+review_long_list,ulaşmak,30 syns: varmak|gelmek|erişmek|yetişmek|dökülmek|aksetmek|ayak basmak|bulmak|dayamak|dayanmak...,verified/retained
+fused_dup_removed,umursamamak,aldırışetmemek,removed invalid fused duplicate
+review_long_key,"ununu elemiş, eleğini asmış",1 syns,retained proverb/idiom
+replaced_key,unvan,ünvan,fixed via data/thesaurus_fixes.tsv
+self_ref_removed,ünvan,ünvan,removed self-reference
+fused_dup_removed,usandırmak,aşırıgitmek,removed invalid fused duplicate
+fused_dup_removed,uskumrugillerden,maltapalamudu,removed invalid fused duplicate
+review_long_list,uygun,57 syns: elverişli|yarar|müsait|muvafık|orantılı|oranlı|yakışır|yaraşır|uz|mutabık...,verified/retained
+fused_dup_removed,uymak,bağlıkalmak,removed invalid fused duplicate
+fused_dup_removed,uyuşmamak,ayrıdüşmek,removed invalid fused duplicate
+fused_dup_removed,uzun,kurdelebalığı,removed invalid fused duplicate
+review_long_list,uzun,44 syns: ayrıntılı|derinlemesine|karşıtı|altıntop|ankara keçisi|ankara tavşanı|boynuz|cayırdatmak|çubuk makarna|deniztavşanı...,verified/retained
+review_long_key,"üç göç, bir yangın yerini tutar",1 syns,retained proverb/idiom
+review_long_list,üge,37 syns: ünlü|tanınmış|meşhur|adlı|adalan|adaldı|adalır|adalmış|adanır|abdan...,verified/retained
+review_long_list,ünaldı,37 syns: ünlü|tanınmış|meşhur|adlı|adalan|adaldı|adalır|adalmış|adanır|abdan...,verified/retained
+fused_dup_removed,ünlenmek,adıduyulmak,removed invalid fused duplicate
+review_long_list,ünlü,70 syns: şöhretli|meşhur|namlı|şanlı|namdar|e|ı|i|o|ö...,verified/retained
+replaced_syn,ünvan,unvan -> ünvan,fixed via data/thesaurus_fixes.tsv
+self_ref_removed,ünvan,ünvan,removed self-reference
+review_long_key,"ürmesini bilmeyen köpek, sürüye kurt getirir",1 syns,retained proverb/idiom
+review_long_list,üstün,26 syns: faik|fetha|âlâ|değer|ekstra|ezici|kan kırmızı|karakter|kral|kudretli...,verified/retained
+fused_dup_removed,üşniye,suyosunları,removed invalid fused duplicate
+review_long_list,üyge,37 syns: ünlü|tanınmış|meşhur|adlı|adalan|adaldı|adalır|adalmış|adanır|abdan...,verified/retained
+fused_dup_removed,üzülmek,bağrınıezmek,removed invalid fused duplicate
+fused_dup_removed,üzülmek,canıacımak,removed invalid fused duplicate
+review_long_list,üzülmek,39 syns: kaygılanmak|acılanmak|alt üst olmak|bağrını ezmek|bedbaht olmak|canı acımak|efkârlanmak|esef etmek|eseflenmek|fenasına gitmek...,verified/retained
+review_long_list,üzüntü,44 syns: teessür|acı|acısız|ağıt|ağız burun birbirine karışmak|ağlamak|bun|çeki|dert|dünyayı gözü görmemek...,verified/retained
+fused_dup_removed,vagina,dölyolu,removed invalid fused duplicate
+review_long_list,varlık,30 syns: mevcudiyet|para|mal|mülk|zenginlik|önemli|yararlı|variyet|ömür|hayat...,verified/retained
+review_long_key,"var varlatır, yok söyletir",1 syns,retained proverb/idiom
+fused_dup_removed,vazgeçmek,fariğolmak,removed invalid fused duplicate
+fused_dup_removed,venüs,çobanyıldızı,removed invalid fused duplicate
+self_ref_removed,veraset,veraset,removed self-reference
+fused_dup_removed,veraset,soyaçekim,removed invalid fused duplicate
+review_long_key,veri hazırlama ve kontrol işletmeni,1 syns,retained proverb/idiom
+review_long_list,vermek,32 syns: iletmek|atfetmek|bildirmek|döndürmek|çevirmek|yöneltmek|satmak|ödemek|yaymak|oluşturmak...,verified/retained
+fused_dup_removed,volan,düzenteker,removed invalid fused duplicate
+fused_dup_removed,voleybol,uçantop,removed invalid fused duplicate
+review_long_list,vurmak,42 syns: koymak|çarpmak|çıkmak|sürmek|bağlamak|takmak|kakmak|uygulamak|basmak|yaralamak...,verified/retained
+dropped_key,where,,dropped via data/thesaurus_fixes.tsv
+dropped_key,www.saglikli-yasamak.com[http://www.saglikli-yasamak.com],,dropped via data/thesaurus_fixes.tsv
+review_long_key,"yaka bir tarafta, paça bir tarafta",1 syns,retained proverb/idiom
+review_long_list,yakışıklı,26 syns: gösterişli|güzel|ağzı burnu yerinde|alengirli|aynalı|baydan|bayın|baysan|boylu boslu|boyluğ...,verified/retained
+fused_dup_removed,yalıçapkını,iskelekuşu,removed invalid fused duplicate
+review_long_key,"yalnız taş, duvar olmaz",1 syns,retained proverb/idiom
+review_long_key,"yaman komşu, yaman avrat, yaman at; birinden göç, birin boşa, birin sat",1 syns,retained proverb/idiom
+review_long_list,yan,26 syns: arka|yön|taraf|yer|üst|birlikte|üstte|altta|tali|taç...,verified/retained
+fused_dup_removed,yangın çıkmak,ateşçıkmak,removed invalid fused duplicate
+normalized_syn,yanlış,'sa\xadkîm' -> 'sakîm',normalized whitespace/soft-hyphen
+review_long_list,yanlış,25 syns: yanılgı|hata|hatalı|galat|sehiv|batıl|haksızlık|sakim|gerçekdışı|yamuk...,verified/retained
+fused_dup_removed,yanmak,ateşalmak,removed invalid fused duplicate
+review_long_list,yapı,25 syns: strüktür|bina|yol|oluşturma|bünye|yapma|mamul|yapılmış|ayna taşı|dokuma...,verified/retained
+review_long_list,yapmak,32 syns: gerçekleştirmek|oluşturmak|onarmak|üretmek|uygulamak|salgılamak|çıkarmak|evlendirmek|edinmek|davranmak...,verified/retained
+review_long_list,yaş,25 syns: çağ|nemli|ıslak|kurumamış|kurutulmamış|taze|kötü|zor|korkulu|sin...,verified/retained
+review_long_key,"yaş yetmiş, iş bitmiş",1 syns,retained proverb/idiom
+review_long_list,yayılmak,33 syns: hastalık|genelleşmek|genişlemek|büyümek|serilmek|döşenmek|açılmak|aksetmek|alıp yürümek|ayyuka çıkmak...,verified/retained
+review_long_key,"yaza çıkardık danayı, beğenmez oldu anayı",1 syns,retained proverb/idiom
+review_long_key,yazın harmana sıçan öküzün kışın yemlikte ağzına gelir,1 syns,retained proverb/idiom
+review_long_key,"yediği önünde, yemediği ardında",1 syns,retained proverb/idiom
+review_long_list,yemek,30 syns: aşındırmak|kemirmek|oymak|delmek|ısırmak|batmak|çizmek|kaşındırmak|dalamak|tutulmak...,verified/retained
+normalized_key,'ye\xadni','yeni',normalized whitespace/soft-hyphen
+review_long_key,"yenice eleğim, seni nerelere asayım?",1 syns,retained proverb/idiom
+fused_dup_removed,yenmek,başgelmek,removed invalid fused duplicate
+review_long_list,yer,61 syns: mahal|dünya|durum|ülke|mekân|gezinilen|yerküre|bulunulan|yaşanılan|kasaba...,verified/retained
+replaced_key,yeşilbiber,yeşil biber,fixed via data/thesaurus_fixes.tsv
+fused_dup_removed,yıkanmak,bıcıbıcıyapmak,removed invalid fused duplicate
+fused_dup_removed,yıkmak,aşağıalmak,removed invalid fused duplicate
+normalized_syn,yılmayıp,'pabuç  bırakmamak' -> 'pabuç bırakmamak',normalized whitespace/soft-hyphen
+review_long_list,yiğit,46 syns: delikanlı|güçlü|cesur|eralp|acar|acaralp|alp|alpay|alperen|aydınalp...,verified/retained
+review_long_key,"yiğit düşman karşısında, alçak savaşta belli olur",1 syns,retained proverb/idiom
+review_long_key,"yiğit orduda, bilge dernekte belli olur",1 syns,retained proverb/idiom
+self_ref_removed,yivşit,yivşit,removed self-reference
+became_empty,yivşit,(noun)|yivşit,sense became empty after cleanup
+review_long_list,yoksul,29 syns: fakir|yetersiz|fukara|altta yok üstte yok|beş parasız|cıbıl|çıplak|çorak|çulsuz|fakirce...,verified/retained
+review_long_list,yol,59 syns: karada|havada|tarik|yolculuk|hız|yöntem|davranış|tutum|sistem|usul...,verified/retained
+fused_dup_removed,yolu düşmek,ayağıdüşmek,removed invalid fused duplicate
+review_long_key,"yukarı tükürsem bıyık, aşağı tükürsem sakal",1 syns,retained proverb/idiom
+review_long_list,yumuşak,35 syns: ılıman|kaba|hırçın|uysal|okşayıcı|tatlı|hoş|sessiz|hafif|arap sabunu...,verified/retained
+review_long_key,yüksek düzey veri bağlantısı denetimi,1 syns,retained proverb/idiom
+normalized_syn,yükseklik,'şere\xadf' -> 'şeref',normalized whitespace/soft-hyphen
+review_long_key,"yükte hafif, pahada ağır",2 syns,retained proverb/idiom
+review_long_list,yüz,39 syns: 100|c|kez|başta|alın|göz|burun|ağız|sima|çehre...,verified/retained
+replaced_syn,zabzab,men\'etmek -> men'etmek,fixed via data/thesaurus_fixes.tsv
+review_long_list,zaman,28 syns: vakit|çağ|mevsim|devir|dönem|sürev|dehr|rüzgâr|ahit|avan...,verified/retained
+replaced_syn,zambakgillerden,akzambak -> ak zambak,fixed via data/thesaurus_fixes.tsv
+review_long_list,zayıf,50 syns: sıska|cılız|arık|sağlamlığı|yeteneksiz|önemli|enerjisi|etkisi|eti|güçsüz...,verified/retained
+normalized_key,'zeba\xadn','zeban',normalized whitespace/soft-hyphen
+review_long_key,"zenginin azğını, kürk giyer yaz günü",1 syns,retained proverb/idiom
+dropped_syn,zenginlik,www.saglikli-yasamak.com[http://www.saglikli-yasamak.com],dropped via data/thesaurus_fixes.tsv
+review_long_key,ziyan olan koyunun kuyruğu yağlı olur,1 syns,retained proverb/idiom
