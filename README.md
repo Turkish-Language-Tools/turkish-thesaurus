@@ -1,4 +1,4 @@
-# turkish-thesaurus
+# Turkish Thesaurus
 
 Turkish MyThes v2 thesaurus (`th_tr_TR_v2.dat`, `th_tr_TR_v2.idx`) built deterministically on top of [`maidis/mythes-tr`](https://github.com/maidis/mythes-tr), with structural repair, deduplication, and TDK 2023+ synchronization.
 
