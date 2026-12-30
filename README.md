@@ -30,6 +30,10 @@ When building alongside `turkish-spellcheck`, pass `HUNSPELL_DIC` and `HUNSPELL_
 
 > **Note:** Keep `data/tdk_sync.tsv` in sync with `turkish-spellcheck/data/tdk_sync.tsv`.
 
+## Reporting problems
+
+Please report problems in the [extension repository](https://github.com/Turkish-Language-Tools/libreoffice-turkish-extension/issues/new/choose), which collects reports for all components.
+
 ## Licensing
 
 - Repository code, tooling, and modifications: **Mozilla Public License v2.0 (MPL-2.0)** — see [LICENSE.md](LICENSE.md).
