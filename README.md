@@ -20,13 +20,13 @@ Turkish MyThes v2 thesaurus (`th_tr_TR_v2.dat`, `th_tr_TR_v2.idx`) built determi
 ## Build & Test
 
 ```sh
-make build        # Rebuild th_tr_TR_v2.dat/.idx (optionally pass HUNSPELL_DIC=... HUNSPELL_AFF=...)
+make build        # Rebuild th_tr_TR_v2.dat/.idx (needs turkish-spellcheck, see below)
 make build-clean  # Rebuild Wiktionary-only CC-BY-SA profile into reports/
 make test         # Validate UTF-8 sort order, byte offsets, and integrity
 make audit        # Audit upstream provenance in upstream/mythes-tr/
 ```
 
-When building alongside `turkish-spellcheck`, pass `HUNSPELL_DIC` and `HUNSPELL_AFF` to filter invalid fused-space duplicates against the Hunspell dictionary (done automatically by `libreoffice-turkish-extension`).
+The build uses the `turkish-spellcheck` dictionary to remove wrongly joined duplicates (`öbürdünya` next to `öbür dünya`). It looks for it in `../turkish-spellcheck`; if yours is elsewhere, run `make SPELL_DIR=/path/to/turkish-spellcheck`. Without the dictionary the build stops.
 
 > **Note:** Keep `data/tdk_sync.tsv` in sync with `turkish-spellcheck/data/tdk_sync.tsv`.
 
